@@ -1,0 +1,17 @@
+# 228 Coast Strong
+
+> Neighbors protecting our coast — community cleanup across Biloxi, Gulfport, and the Mississippi Gulf Coast pulling dumped tires, TVs, and heavy plastic from bayous, creeks, and marsh.
+
+## Languages Supported
+- English: https://228coaststrong.com/
+- Español: https://228coaststrong.com/es/
+- Tiếng Việt: https://228coaststrong.com/vi/
+- Français: https://228coaststrong.com/fr/
+- Deutsch: https://228coaststrong.com/de/
+- Polski: https://228coaststrong.com/pl/
+
+## Key Pages
+- Home: https://228coaststrong.com/
+- Cleanup Intake / Report a Spot: https://228coaststrong.com/intake/
+- Field Journal: https://228coaststrong.com/journal/
+- Built by Neural Edge 228: https://228neuraledge.dev/
