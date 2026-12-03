@@ -13,12 +13,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Barlow+Semi+Condensed:wght@600&amp;family=Zilla+Slab:wght@600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fbf8f1; --surface:#ffffff; --surface2:#e9f1f4; --ink:#12242e; --muted:#5a6a70; --line:#d3dee2;
-  --green:#0b5a7a; --green-dark:#07425c; --green-deep:#052e40; --amber:#a85f14; --amber-bg:#fdeeda; --red:#a6192e;
-  --crimson:#a6192e; --gold:#ef8f4c; --on-gold:#231a02;
-  --on-dark:#e2f0f5; --on-dark-2:#cfe3ec; --on-dark-muted:#a8c8d4;
-  --dark-grad:linear-gradient(155deg,#0b5a7a 0%,#07425c 55%,#052e40 100%);
-  --radius:14px; --shadow:0 10px 30px rgba(8,38,54,.14);
+  /* Sunrise over the Gulf, Dec 1, 2026 (Q-030 merge): solid deep-teal top, dark veil with the photo showing, sunrise gold, bright near-white page. Sand veil + dark gradient + brass killed. */
+  --bg:#FAF7F0; --surface:#FFFFFF; --surface2:#E0F2F1; --ink:#0F172A; --muted:#475569; --line:#D8E2E8;
+  --green:#006E8A; --green-dark:#004455; --green-deep:#002B36; --green-light:#D9EDF2; --sky:#38bdf8; --sky-deep:#0e7fb8; --amber:#92400E; --amber-bg:#FEF3C7; --red:#a6192e;
+  --crimson:#a6192e; --gold:#F59E0B; --gold-deep:#92400E; --gold-light:#FCD34D; --on-gold:#12262e;
+  --on-dark:#FFFFFF; --on-dark-2:#D6E8EC; --on-dark-muted:#9FC3CC;
+  --sea-mist:#9FD8EF;
+  --radius:14px; --shadow:0 10px 30px rgba(0,43,54,.16);
 }
 
 *{box-sizing:border-box}
@@ -29,39 +30,40 @@ a{color:var(--green);text-underline-offset:3px}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 /* NAV */
-nav.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top{position:sticky;top:0;z-index:50;background:#004455;border-bottom:2px solid rgba(252,211,77,.45)}
 nav.top .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{font-family:"Zilla Slab",Georgia,serif;font-weight:700;letter-spacing:.03em;font-size:22px;color:var(--ink);text-decoration:none}
-.brand span{color:var(--green)}
+nav.top .brand{font-family:"Zilla Slab",Georgia,serif;font-weight:700;letter-spacing:.03em;font-size:22px;color:var(--on-dark);text-decoration:none}
+nav.top .brand span{color:var(--gold-light)}
 .navlinks{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-.navlinks a{font-size:14.5px;font-weight:600;color:var(--muted);text-decoration:none;padding:7px 10px;border-radius:8px}
-.navlinks a:hover{background:var(--surface2);color:var(--ink)}
-.navcta{background:var(--green)!important;color:#fff!important}
+nav.top .navlinks a{font-size:14.5px;font-weight:600;color:var(--on-dark-2);text-decoration:none;padding:7px 10px;border-radius:8px}
+nav.top .navlinks a:hover{background:rgba(238,246,242,.14);color:#fff}
+nav.top .navcta{background:var(--gold)!important;color:var(--on-gold)!important}
+nav.top .backhome{color:var(--on-dark-2)}
 
 /* HERO */
-.hero{position:relative;color:#fff;overflow:hidden;background:var(--green-deep)}
-.hero img.bg{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:center 62%;opacity:.82;will-change:translate}
-.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg, rgba(5,42,31,.16) 0%, rgba(5,42,31,.30) 34%, rgba(5,42,31,.66) 62%, rgba(5,42,31,.93) 90%)}
+.hero{position:relative;color:#fff;overflow:hidden;background:#002B36}
+.hero img.bg{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:center 62%;opacity:1;will-change:translate}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,43,54,.88) 0%, rgba(0,43,54,.78) 45%, rgba(0,43,54,.62) 75%, rgba(0,43,54,.5) 100%)}
 .hero .wrap{position:relative;z-index:4;padding:36px 20px 56px}
-.kicker{display:inline-block;font-family:"Barlow Semi Condensed",sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px}
+.kicker{display:inline-block;font-family:"Barlow Semi Condensed",sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;background:#F59E0B;color:#12262e;border:1px solid #F59E0B;padding:6px 12px;border-radius:999px}
 .hero h1{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(76px,15vw,172px);line-height:.92;letter-spacing:.015em;margin:18px 0 10px}
 .hero .tag{font-size:clamp(20px,3.4vw,30px);font-weight:500;max-width:640px;margin:0 0 8px}
-.hero .sub{max-width:620px;color:var(--on-dark-2);font-size:17px;margin:0 0 26px}
+.hero .sub{max-width:620px;color:#D6E8EC;font-size:17px;margin:0 0 26px}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 22px;border-radius:10px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--gold);color:var(--on-gold)}
-.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost{background:#fffdf6;color:var(--green);border-color:var(--green)}
 /* FLAG PHOTO BAND */
 .flagband{position:relative}
 .flagband img{width:100%;height:clamp(220px,44vh,440px);object-fit:cover;object-position:center 45%}
-.flagband figcaption{position:absolute;right:14px;bottom:12px;font-size:12.5px;line-height:1.4;color:var(--on-dark);background:rgba(5,42,31,.6);padding:5px 11px;border-radius:999px;margin:0}
-.flagband figcaption a{color:var(--gold)}
+.flagband figcaption{position:absolute;right:14px;bottom:12px;font-size:12.5px;line-height:1.4;color:var(--ink);background:rgba(255,255,255,.94);padding:5px 11px;border-radius:999px;margin:0}
+.flagband figcaption a{color:var(--gold-deep)}
 /* SECTIONS */
 section{padding:64px 0}
 section.alt{background:var(--surface2)}
 h2{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(36px,5.6vw,56px);line-height:1.06;margin:0 0 12px;letter-spacing:.01em}
 section h2{position:relative;padding-bottom:16px}
-section h2::after{content:"";position:absolute;left:2px;bottom:0;width:76px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--crimson),var(--gold))}
+section h2::after{content:"";position:absolute;left:2px;bottom:0;width:120px;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='8' viewBox='0 0 120 8'%3E%3Cpath d='M0,4 Q7.5,0 15,4 T30,4 T45,4 T60,4 T75,4 T90,4 T105,4 T120,4' fill='none' stroke='%23F59E0B' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left center/120px 8px}
 h2 .accent{color:var(--green)}
 h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:20px;line-height:1.25}
 .lede{font-size:19px;max-width:760px;color:var(--ink)}
@@ -70,7 +72,7 @@ h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:20px;line-he
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 @media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border:1px solid var(--line);border-top:3px solid #004455;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .card h3{margin:0 0 8px;font-size:20px}
 blockquote.pull{margin:26px 0;padding:6px 0 6px 22px;border-left:5px solid var(--amber);font-size:clamp(21px,3vw,27px);line-height:1.4;font-weight:500}
 figure{margin:0}
@@ -78,8 +80,8 @@ figure img{border-radius:var(--radius)}
 figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}
 .factrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
 @media(max-width:700px){.factrow{grid-template-columns:1fr}}
-.fact{background:var(--dark-grad);color:var(--on-dark);border-radius:var(--radius);padding:18px}
-.fact b{display:block;font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:36px;line-height:1.05;color:var(--gold)}
+.fact{background:#004455;color:var(--on-dark);border-radius:var(--radius);padding:18px}
+.fact b{display:block;font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:36px;line-height:1.05;color:var(--gold-light)}
 .fact span{font-size:14.5px}
 /* FORM */
 .formnote{font-size:14.5px;color:var(--muted)}
@@ -118,53 +120,53 @@ ul.tight li{margin-bottom:7px}
 .heritage .item b{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:17px;color:var(--green)}
 
 /* FOOTER */
-footer{background:var(--dark-grad);color:var(--on-dark);padding:64px 0 48px;margin-top:0}
-footer h2{color:#fff}
+footer{background:#002B36;color:var(--on-dark);padding:64px 0 48px;margin-top:0}
+footer h2{color:var(--on-dark)}
 footer .ded{font-size:19px;max-width:720px}
 footer .creed{margin:26px 0 6px}
-footer .creed p{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(19px,3.4vw,24px);color:#fff;margin:0 0 4px;letter-spacing:.02em}
-footer .hash{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(32px,9vw,46px);color:var(--gold);letter-spacing:.03em;margin:18px 0 6px}
+footer .creed p{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(19px,3.4vw,24px);color:var(--on-dark);margin:0 0 4px;letter-spacing:.02em}
+footer .hash{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(32px,9vw,46px);color:var(--gold-light);letter-spacing:.03em;margin:18px 0 6px}
 footer .fine{font-size:13.5px;color:var(--on-dark-muted);max-width:760px}
 /* MOTION & POLISH */
 ::selection{background:var(--gold);color:var(--on-gold)}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--crimson);z-index:100}
 nav.top{transition:box-shadow .3s ease}
-nav.top.scrolled{box-shadow:0 6px 24px rgba(8,38,54,.18)}
+nav.top.scrolled{box-shadow:0 6px 24px rgba(0,43,54,.18)}
 .hero img.bg{animation:heroZoom 28s ease-in-out infinite alternate}
 @keyframes heroZoom{from{transform:scale(1.04)}to{transform:scale(1.15)}}
-.hero h1{text-shadow:0 4px 30px rgba(5,42,31,.5)}
+.hero h1{text-shadow:0 2px 18px rgba(0,20,28,.65)}
 .hero .wrap>*{animation:heroIn .9s cubic-bezier(.2,.7,.2,1) both}
 .hero .wrap>*:nth-child(2){animation-delay:.08s}
 .hero .wrap>*:nth-child(3){animation-delay:.16s}
 .hero .wrap>*:nth-child(4){animation-delay:.24s}
 .hero .wrap>*:nth-child(5){animation-delay:.32s}
 @keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-.hero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:54px;display:block}
-.hero .wave path{fill:var(--bg)}
-.ticker{background:var(--crimson);color:var(--on-dark);overflow:hidden;padding:10px 0}
+.hero .wave{position:absolute;left:-24px;right:-24px;bottom:-1px;width:auto;height:54px;display:block;animation:waveSway 16s ease-in-out infinite alternate}
+.hero .wave path{fill:rgba(159,216,239,.32)}
+.ticker{background:#002B36;color:#fff;overflow:hidden;padding:10px 0;border-top:1px solid rgba(252,211,77,.55);border-bottom:1px solid rgba(252,211,77,.55)}
 .ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite;font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .ticker-track span{padding:0 10px}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(8,38,54,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,43,54,.22)}
 .card,.step,.channel{transition:transform .25s ease,box-shadow .25s ease}
-.card:hover,.step:hover,.channel:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(8,38,54,.16)}
+.card:hover,.step:hover,.channel:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,43,54,.18)}
 section[id]{scroll-margin-top:84px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-footer .hash{text-shadow:0 0 26px rgba(233,180,76,.35)}
+footer .hash{text-shadow:0 0 26px rgba(252,211,77,.30)}
 /* STAT BAND */
-.statband{background:var(--dark-grad);color:var(--on-dark);border-top:3px solid var(--gold)}
+.statband{background:#004455;color:var(--on-dark);border-top:3px solid var(--gold)}
 .statband .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0;padding-bottom:0}
-.stat{padding:28px 18px;text-align:center;border-left:1px solid rgba(233,180,76,.25)}
+.stat{padding:28px 18px;text-align:center;border-left:1px solid rgba(252,211,77,.35)}
 .stat:first-child{border-left:none}
-.stat b{display:block;font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(34px,4.6vw,52px);color:var(--gold);line-height:1.02}
+.stat b{display:block;font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(34px,4.6vw,52px);color:var(--sky);line-height:1.02}
 .stat span{display:block;margin-top:7px;font-size:14px;line-height:1.45;color:var(--on-dark-muted)}
-@media(max-width:760px){.statband .wrap{grid-template-columns:1fr 1fr}.stat{border-left:none;border-top:1px solid rgba(233,180,76,.18)}.stat:nth-child(-n+2){border-top:none}}
+@media(max-width:760px){.statband .wrap{grid-template-columns:1fr 1fr}.stat{border-left:none;border-top:1px solid rgba(252,211,77,.28)}.stat:nth-child(-n+2){border-top:none}}
 
 /* 001 ALPHA: participation, sponsorship and family learning */
 .hero h1{font-size:clamp(42px,7.5vw,94px);line-height:1.04;max-width:960px;margin:14px 0 22px;letter-spacing:-.025em}
-.hero h1 span{display:block;color:var(--gold)}
+.hero h1 span{display:block;color:var(--gold-light)}
 .hero-brand{font-family:"Zilla Slab",Georgia,serif;font-size:26px;font-weight:700;letter-spacing:.08em;margin:24px 0 0}
 .hero .wrap{padding-bottom:70px}
 .participation{margin-top:28px}
@@ -172,7 +174,7 @@ footer .hash{text-shadow:0 0 26px rgba(233,180,76,.35)}
 .participation .card p{margin:0}
 .participation .btn{margin-top:auto;text-align:center;background:var(--green);color:#fff}
 .route-note{max-width:760px;font-size:15px;color:var(--muted);margin-top:20px}
-.sponsor-name{font-family:"Zilla Slab",Georgia,serif;font-size:clamp(32px,6vw,54px);line-height:1.1;font-weight:700;margin:10px 0}.sponsor-badge{display:inline-block;background:var(--gold);color:#052e40;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}.sponsor-card{border-top:4px solid var(--gold)}.sponsor-poster{margin:0 auto 30px;max-width:760px}.sponsor-photo{width:100%;height:auto;display:block;border-radius:12px;border:3px solid var(--gold);margin:0 0 14px}.sponsor-poster img{width:100%;height:auto;display:block;border-radius:14px;border:3px solid var(--gold);box-shadow:0 10px 30px rgba(5,42,31,.25)}
+.sponsor-name{font-family:"Zilla Slab",Georgia,serif;font-size:clamp(32px,6vw,54px);line-height:1.1;font-weight:700;margin:10px 0}.sponsor-badge{display:inline-block;background:var(--gold);color:var(--on-gold);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}.sponsor-card{border-top:4px solid var(--gold)}.sponsor-poster{margin:0 auto 30px;max-width:760px}.sponsor-photo{width:100%;height:auto;display:block;border-radius:12px;border:3px solid var(--gold);margin:0 0 14px}.sponsor-poster img{width:100%;height:auto;display:block;border-radius:14px;border:3px solid var(--gold);box-shadow:0 10px 30px rgba(0,43,54,.25)}
 .support-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .support-actions .btn{background:var(--green);color:#fff}
 .activity{border:2px solid var(--green);border-radius:var(--radius);padding:26px;background:var(--surface)}
@@ -188,13 +190,13 @@ footer .hash{text-shadow:0 0 26px rgba(233,180,76,.35)}
 .law-steps li{margin:10px 0}
 .skip-link{position:absolute;top:-100px;left:15px;z-index:200;background:var(--surface);padding:12px}
 .skip-link:focus{top:8px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
-.menu-toggle{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:8px 14px;background:var(--surface);color:var(--ink);margin-left:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+nav.top .menu-toggle{font:inherit;font-weight:700;border:1px solid rgba(238,246,242,.5);border-radius:8px;padding:8px 14px;background:rgba(238,246,242,.12);color:var(--on-dark);margin-left:auto}
 
 @media(max-width:740px){
  .brand{font-size:17px}.hero .wrap{padding-top:28px}.hero h1{font-size:clamp(40px,10vw,62px)}
  nav.top .wrap{gap:8px}.menu-ready .menu-toggle{display:block}.menu-ready .navlinks{display:none;width:100%;margin:6px 0 0;gap:5px}
- .menu-ready .navlinks.open{display:flex}.navlinks a{font-size:15px;padding:10px}.activity{padding:20px}
+ .menu-ready .navlinks.open{display:flex}nav.top .navlinks a{font-size:15px;padding:10px}.activity{padding:20px}
  .activity-actions{display:grid;grid-template-columns:1fr}.support-actions .btn{width:100%;text-align:center}
 }
 @media(min-width:741px){.menu-toggle{display:none!important}}
@@ -209,9 +211,11 @@ body{overflow-wrap:break-word}
 .card,.channel,.step{overflow-wrap:anywhere}
 h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}
 .language-switch{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;width:100%;border-top:1px solid var(--line);padding-top:6px}
-.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid transparent}
-.language-switch a[aria-current=page]{background:var(--green);color:#fff}
+.language-switch a{display:inline-flex;align-items:center;gap:16px;justify-content:center;min-height:44px;padding:8px 12px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid transparent}
+nav.top .language-switch a{color:var(--on-dark-2)}
+.language-switch a[aria-current=page]{background:#004455;color:#fff}
 .language-switch a:hover{border-color:var(--green)}
+nav.top .language-switch a:hover{border-color:rgba(252,211,77,.6)}
 .menu-toggle,.copybtn,.navlinks a{min-height:44px}
 .navlinks a{display:inline-flex;align-items:center}
 .channel .num{display:inline-flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere}
@@ -232,12 +236,12 @@ html[lang=vi] h1,html[lang=vi] h2,html[lang=vi] h3,html[lang=vi] .brand,html[lan
 
 @media(max-width:740px){
  nav.top .wrap{gap:6px 12px;padding-top:max(8px,env(safe-area-inset-top));padding-bottom:6px}
- .brand{flex:1;min-width:0;font-size:16px;line-height:1.35;letter-spacing:0}
- .menu-toggle{flex-shrink:0;font-size:15px;max-width:45%;padding:8px 12px}
+ nav.top .brand{flex:1;min-width:0;font-size:16px;line-height:1.35;letter-spacing:0}
+ nav.top .menu-toggle{flex-shrink:0;font-size:15px;max-width:45%;padding:8px 12px}
  .language-switch{justify-content:flex-start;gap:2px;padding-top:2px}
  .language-switch a{padding:7px 12px;font-size:14px}
  .navlinks{order:4;margin-left:0;max-height:58vh;max-height:58svh;overflow-y:auto;overscroll-behavior:contain}
- .navlinks a{flex:1 1 45%;padding:10px 12px;line-height:1.4}
+ nav.top .navlinks a{flex:1 1 45%;padding:10px 12px;line-height:1.4}
  .hero .wrap{padding-top:28px;padding-bottom:48px}
  .hero-brand{margin:16px 0 0;font-size:20px}
  .hero h1{font-size:clamp(35px,9.2vw,52px);line-height:1.13;letter-spacing:-.02em;margin:16px 0 20px}
@@ -264,7 +268,7 @@ html[lang=vi] h1,html[lang=vi] h2,html[lang=vi] h3,html[lang=vi] .brand,html[lan
 @media print{.language-switch,.quick-start{display:none!important}}
 
 .btn,.start-card,.language-switch a{transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.btn,.start-card,.language-switch a{transition:none}}
 
 /* Journal, useful answers and simple sharing in the existing marsh palette. */
@@ -292,18 +296,22 @@ summary{min-height:44px}
 .share-site:disabled{cursor:wait;opacity:.75;transform:none}
 .share-status{font-size:15px;font-weight:600;min-height:3em;margin:14px 0 4px}
 .site-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;font-weight:600;overflow-wrap:anywhere}
-.back-top{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);font-weight:700}
+.back-top{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-light);font-weight:700}.back-top:hover{color:#FDE68A}
 @media(max-width:740px){.journal-grid,.faq-grid{grid-template-columns:minmax(0,1fr)}.faq-grid{gap:20px}.share-panel .btn{width:100%}.journal-card h3{font-size:23px}}
 @media print{#journal,#faq,.back-top{display:none!important}}
 
-.footer-map{margin:26px 0;text-align:left;border-top:1px solid rgba(255,255,255,.25);padding-top:18px}.footer-map h3{color:var(--gold);font-size:20px}.footer-map>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 16px}.footer-map a{display:flex;align-items:center;min-height:44px;color:var(--on-dark);font-size:15px;text-decoration:none;overflow-wrap:anywhere}.footer-map a:hover{text-decoration:underline;color:var(--gold)}@media(max-width:740px){.footer-map>div{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{.footer-map{display:none}}
+.footer-map{margin:26px 0;text-align:left;border-top:1px solid rgba(238,246,242,.25);padding-top:18px}.footer-map h3{color:var(--gold-light);font-size:20px}.footer-map>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 16px}.footer-map a{display:flex;align-items:center;min-height:44px;color:var(--on-dark);font-size:15px;text-decoration:none;overflow-wrap:anywhere}.footer-map a:hover{text-decoration:underline;color:var(--sky)}@media(max-width:740px){.footer-map>div{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{.footer-map{display:none}}
 
-.footer-map .footer-column{display:flex;flex-direction:column;gap:2px}.footer-map h4{color:var(--gold);font-size:15px;margin:0 0 10px}.footer-support{font-size:13px;color:var(--on-dark-muted);text-align:left;border-top:1px solid rgba(255,255,255,.25);padding-top:18px}.footer-support a{color:var(--on-dark);font-weight:600}#sponsors{scroll-margin-top:190px}
+.footer-map .footer-column{display:flex;flex-direction:column;gap:2px}.footer-map h4{color:var(--gold-light);font-size:15px;margin:0 0 10px}.footer-support{font-size:13px;color:var(--on-dark-muted);text-align:left;border-top:1px solid rgba(238,246,242,.25);padding-top:18px}.footer-support a{color:var(--on-dark);font-weight:600}#sponsors{scroll-margin-top:190px}
 
 /* Retained Network and Worldwide layout */
 
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
-.filters label{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);padding:9px 14px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer}
+.filters label{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);padding:9px 14px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:border-color .18s ease,background .18s ease,box-shadow .18s ease,transform .18s ease}
+.filters label:hover{border-color:var(--green);background:var(--green-light);box-shadow:0 4px 12px rgba(0,43,54,.14);transform:translateY(-1px)}
+.filters label:focus-within{outline:3px solid var(--sky);outline-offset:2px}
+.filters label:has(input:checked){border-color:var(--green);background:var(--green-light)}
+@media(prefers-reduced-motion:reduce){.filters label{transition:none}.filters label:hover{transform:none}}
 .filters input{width:18px;height:18px;accent-color:var(--green)}
 details.org{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px;overflow:hidden}
 details.org summary{cursor:pointer;padding:18px 20px;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
@@ -316,25 +324,35 @@ details.org .body p{margin:0 0 10px}
 .draft{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber);padding:3px 9px;border-radius:999px;text-transform:uppercase}
 .hidden-card{display:none!important}
 
-section.worldwide{background:var(--green-dark);color:#e9f4f8}
-section.worldwide h2{color:#fff}
-section.worldwide h2 .accent{color:#ef8f4c}
-section.worldwide .lede{color:#e2f0f5}
+section.worldwide{background:var(--surface2);color:var(--ink)}
+section.worldwide h2{color:var(--ink)}
+section.worldwide h2 .accent{color:var(--gold-deep)}
+section.worldwide .lede{color:var(--muted)}
 .globe-wrap{display:flex;flex-direction:column;align-items:center;gap:16px}
 .globe{width:min(320px,78vw);height:auto;animation:globeFloat 7s ease-in-out infinite alternate}
 @keyframes globeFloat{from{transform:translateY(0)}to{transform:translateY(-10px)}}
 .globe-spin{transform-box:fill-box;transform-origin:center;animation:globeSpin 26s linear infinite}
 .globe-orbit{transform-box:fill-box;transform-origin:center;animation:globeSpin 16s linear infinite reverse}
 @keyframes globeSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.globe-cap{font-size:15px;color:#a8c8d4;text-align:center;max-width:340px;margin:0}
+.globe-cap{font-size:15px;color:var(--muted);text-align:center;max-width:340px;margin:0}
 .worldpoints{display:grid;gap:14px;margin-top:22px}
-.worldpoint{border-left:3px solid #ef8f4c;padding:2px 0 2px 16px}
-.worldpoint b{display:block;font-size:17.5px;color:#fff}
-.worldpoint p{margin:2px 0 0;font-size:15.5px;color:#cfe3ec}
+.worldpoint{border-left:3px solid var(--gold);padding:2px 0 2px 16px}
+.worldpoint b{display:block;font-size:17.5px;color:var(--ink)}
+.worldpoint p{margin:2px 0 0;font-size:15.5px;color:var(--muted)}
 .postcard{margin-top:28px;color:var(--ink)}
 .postcard h3{color:var(--ink)}
 
 details.org summary{min-height:44px;flex-wrap:wrap}details.org summary .tagchip{white-space:normal;background:var(--surface2)}
+
+/* Coastal Reimagine, Dec 1, 2026: deep-water current. Front wave flows below the
+   hero text (veil solid to 92% above it); tide sheen drifts the dark bands. */
+.hero::after{content:"";position:absolute;left:-40px;right:-40px;bottom:-1px;height:56px;z-index:3;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='56' viewBox='0 0 720 56'%3E%3Cpath d='M0,28 C120,6 240,50 360,28 C480,6 600,50 720,28 L720,56 L0,56 Z' fill='rgba(159,216,239,0.20)'/%3E%3C/svg%3E") repeat-x left bottom/720px 56px;animation:tideFlow 26s linear infinite}
+@keyframes tideFlow{from{background-position-x:0}to{background-position-x:720px}}
+@keyframes waveSway{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+.statband,.fact{background-color:#004455;background-image:linear-gradient(115deg,transparent 42%,rgba(159,216,239,.12) 50%,transparent 58%);background-size:220% 100%;animation:tideSheen 34s ease-in-out infinite alternate}
+footer{background-color:#002B36;background-image:linear-gradient(115deg,transparent 42%,rgba(159,216,239,.12) 50%,transparent 58%);background-size:220% 100%;animation:tideSheen 34s ease-in-out infinite alternate}
+@keyframes tideSheen{from{background-position:0% 0}to{background-position:100% 0}}
+
 </style>
 <link rel="alternate" hreflang="en" href="https://228coaststrong.com/">
 <link rel="alternate" hreflang="es" href="https://228coaststrong.com/es/">
@@ -348,14 +366,14 @@ details.org summary{min-height:44px;flex-wrap:wrap}details.org summary .tagchip{
 <meta property="og:title" content="Coast Strong — Neighbors protecting our coast">
 <meta property="og:description" content="Neighbors caring for the Mississippi Gulf Coast. Find a way to help, learn with your family, report dumping safely, or ask about sponsoring Coast Strong.">
 <meta property="og:url" content="https://228coaststrong.com/">
-<meta property="og:image" content="https://228coaststrong.com/assets/bayou-marsh.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1280">
+<meta property="og:image" content="https://228coaststrong.com/assets/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A Mississippi Gulf Coast bayou marsh in golden light — cordgrass and winding channels of still water, cypress trees hung with Spanish moss, and a great blue heron standing in the shallows">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Coast Strong — Neighbors protecting our coast">
 <meta name="twitter:description" content="Neighbors caring for the Mississippi Gulf Coast. Find a way to help, learn with your family, report dumping safely, or ask about sponsoring Coast Strong.">
-<meta name="twitter:image" content="https://228coaststrong.com/assets/bayou-marsh.webp">
+<meta name="twitter:image" content="https://228coaststrong.com/assets/og-share.jpg">
 <meta name="twitter:image:alt" content="A Mississippi Gulf Coast bayou marsh in golden light — cordgrass and winding channels of still water, cypress trees hung with Spanish moss, and a great blue heron standing in the shallows">
 <link rel="alternate" type="application/rss+xml" title="Coast Strong — Journal" href="/journal/feed.xml">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Coast Strong","url":"https://228coaststrong.com/","inLanguage":"en"}</script>
@@ -364,24 +382,24 @@ details.org summary{min-height:44px;flex-wrap:wrap}details.org summary .tagchip{
 <link rel="alternate" hreflang="de" href="https://228coaststrong.com/de/">
 <link rel="alternate" hreflang="pl" href="https://228coaststrong.com/pl/">
 <style id="coast-approved-appearance-20261027">
-/* Approved screenshot appearance: fixed coastal-blue hero in every color mode. */
-:root{--gold:#fa6b12;--on-gold:#102b3a}
+/* Top Anchor, Dec 1, 2026: solid deep-teal nav, teal kicker, hero text on fully solid ground (sub clears the photo), deeper brass. */
+:root{--gold:#F59E0B;--gold-deep:#92400E;--gold-light:#FCD34D;--on-gold:#12262e}
 /* fix-all: separator between brand name and Bayou Watch, matching the
    English homepage's literal ' · ' (translated brands jammed them together). */
-.brand .brand-watch::before{content:" \00B7 ";color:var(--ink)}
-nav.top{background:#fbfaf7}
-.hero{background:#082e40}
-.hero .veil{background:linear-gradient(180deg,rgba(5,39,55,.86) 0%,rgba(5,39,55,.90) 62%,rgba(5,39,55,.95) 100%)}
-.hero-brand{color:#fa6b12;letter-spacing:.02em}
-.hero h1 span{color:#fa6b12}
-.hero .btn-solid{background:#fa6b12;color:#102b3a}
-.hero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.66);color:#fff}
+.brand .brand-watch::before{content:" \00B7 ";color:var(--gold-light)}
+nav.top{background:#004455}
+.hero{background:#002B36}
+.hero .veil{background:linear-gradient(180deg, rgba(0,43,54,.88) 0%, rgba(0,43,54,.78) 45%, rgba(0,43,54,.62) 75%, rgba(0,43,54,.5) 100%)}
+.hero-brand{color:var(--gold-light);letter-spacing:.02em}
+.hero h1 span{color:var(--gold-light)}
+.hero .btn-solid{background:var(--gold);color:var(--on-gold)}
+.hero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.75);color:#fff}
 .hero .tag{color:#fff}
-.hero .sub{color:#cfe3ec}
-.language-switch a{gap:10px}
+.hero .sub{color:#D6E8EC}
+.language-switch a{gap:16px}
 @media(max-width:740px){
- .language-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px;justify-content:stretch;padding:4px 0 8px}
- .language-switch a{min-width:0;min-height:44px;padding:10px 4px;font-size:14px;gap:10px;white-space:nowrap}
+ .language-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 8px;justify-content:stretch;padding:4px 0 8px}
+ .language-switch a{min-width:0;min-height:44px;padding:10px 4px;font-size:14px;gap:16px;white-space:nowrap}
  /* fix-all: on narrow screens the language row lives inside the menu, so the
     sticky header is one slim row (brand + Menu) until the menu opens. */
  .menu-ready .language-switch{display:none}
@@ -389,7 +407,11 @@ nav.top{background:#fbfaf7}
  .hero .wrap{padding-top:34px}
  .hero-brand{font-size:25px;margin-top:20px}
 }
+@media(max-width:360px){
+ .language-switch a{padding:10px 2px;font-size:13px}
+}
 </style>
+<link rel="stylesheet" href="/tv.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -426,7 +448,7 @@ nav.top{background:#fbfaf7}
       <a class="btn btn-ghost" href="#report">Report dumping safely</a>
     </div>
     <p class="tag">This is our community. This is our pride. This is our coast.</p>
-    <p class="sub">Neighbors protecting our water, our seafood, and the coast our children will inherit. All glory to God, and all credit to the community.</p>
+    <p class="sub">Neighbors protecting our water, our seafood, and the coast our children will inherit. From the bayous and creeks to the working docks, we show up for the waters that feed our families, and we mean to leave them cleaner than we found them. All glory to God, and all credit to the community.</p>
     
   </div>
 </header>
@@ -485,7 +507,7 @@ nav.top{background:#fbfaf7}
         </blockquote>
       </div>
       <figure>
-        <img src="assets/volunteers.webp" alt="Community volunteers with gloves, grabbers, and trash bags cleaning along a bayou shoreline" width="1920" height="1280" decoding="async" loading="lazy"/>
+        <img src="assets/bayou-sunrise.svg" alt="Illustration: sunrise over a Gulf bayou — a shrimp boat on still water, an egret in flight, marsh grass and a moss-draped cypress, in Coast Strong's poster style" width="1920" height="1280" decoding="async" loading="lazy"/>
         <figcaption>The answer is people: neighbors with gloves on, bags in hand, documenting everything they pull out.</figcaption>
       </figure>
     </div>
@@ -1032,12 +1054,14 @@ STATUS:           Photographed, reported, hauled out, and logged — founding en
       <p>We are proud.</p>
     </div>
     <div class="hash">#COASTSTRONG</div><nav id="footerMap" class="footer-map" aria-label="Explore Coast Strong"><h3>Explore Coast Strong</h3><div class="footer-columns"><div class="footer-column"><h4>Take part</h4><a href="#signup">Ways to help</a><a href="#kids">Coast Kids</a><a href="#report">Report dumping</a><a href="#feedback">Ideas &amp; feedback</a></div><div class="footer-column"><h4>Explore the coast</h4><a href="#receipts">Community log</a><a href="#network">Network</a><a href="#watches">The watches</a><a href="#water">Our water</a><a href="#journal">Journal &amp; guides</a></div><div class="footer-column"><h4>About Coast Strong</h4><a href="#top">Back to the top</a><a href="#start">Start here</a><a href="#faq">Questions &amp; answers</a><a href="#sponsors">Our sponsors</a></div></div></nav><p class="footer-support">Site maintenance: <a href="https://228mooreelectric.com/">Moore Electric</a> · <a href="tel:+12282249150">(228) 224-9150</a><br>Moore Electric maintains this site and covers its domain registration.</p>
-    <p style="margin:0 0 14px"><a href="#signup" style="color:#ef8f4c;font-weight:700">Join Bayou Watch →</a>  ·  <a href="#report" style="color:#ef8f4c;font-weight:700">Report dumping →</a>  ·  <a href="#receipts" style="color:#ef8f4c;font-weight:700">Community Log →</a></p>
-    <p style="margin:0 0 14px">Email the crew: <a href="/cdn-cgi/l/email-protection#7446464c171b1507000700061b1a13341319151d185a171b19" style="color:#ef8f4c;font-weight:700"><span class="__cf_email__" data-cfemail="5466666c373b3527202720263b3a33143339353d387a373b39">[email&#160;protected]</span></a></p>
+    <p style="margin:0 0 14px"><a href="#signup" style="color:#FCD34D;font-weight:700">Join Bayou Watch →</a>  ·  <a href="#report" style="color:#FCD34D;font-weight:700">Report dumping →</a>  ·  <a href="#receipts" style="color:#FCD34D;font-weight:700">Community Log →</a></p>
+    <p style="margin:0 0 14px">Email the crew: <a href="/cdn-cgi/l/email-protection#7446464c171b1507000700061b1a13341319151d185a171b19" style="color:#FCD34D;font-weight:700"><span class="__cf_email__" data-cfemail="5466666c373b3527202720263b3a33143339353d387a373b39">[email&#160;protected]</span></a></p>
+    <p style="margin:0 0 14px">Follow us: <a href="https://www.facebook.com/profile.php?id=61597021415657" target="_blank" rel="noopener" style="color:#FCD34D;font-weight:700">Coast Strong on Facebook →</a></p>
     <p class="fine">Coast Strong — Bayou Watch Hub is a community page for the Mississippi Gulf Coast. Agency and organization contacts are copied from official public pages researched Oct 15, 2026. This page does not submit or store reports, and nothing is sent in your name from this page. Participation and sponsor inquiries use the email links above. Review and send through your own email app; this page has no signup database. For events run by official programs, verify details on their own official pages.</p>
-    <p class="fine" style="margin-top:18px;border-top:1px solid rgba(255,255,255,.25);padding-top:14px"><em>A small note on how this started: Coast Strong began with one Biloxi neighbor, Devin Moore, who found that dumped TV in the marsh at Bayou Bernard Park on October 15, 2026, and hauled it out. He started this for his family — for Hazel Moore, for Albert Rhett Moore, for Jamie Jarvis Gilbert, for Michelle Gilbert, for Brett Moore, and for Sharon Moore — and that is the whole story of him on this page. This was never about him. It's about the community, and it's about fixing things.</em></p>
+    <p class="fine" style="margin-top:18px;border-top:1px solid rgba(238,246,242,.25);padding-top:14px"><em>A small note on how this started: Coast Strong began with one Biloxi neighbor, Devin Moore, who found that dumped TV in the marsh at Bayou Bernard Park on October 15, 2026, and hauled it out. He started this for his family — for Hazel Moore, for Albert Rhett Moore, for Jamie Jarvis Gilbert, for Michelle Gilbert, for Brett Moore, and for Sharon Moore — and that is the whole story of him on this page. This was never about him. It's about the community, and it's about fixing things.</em></p>
     <p><a class="back-top" href="#top">Back to top ↑</a></p>
   </div>
+  <div style="text-align:center;padding:4px 0 28px"><style>.cs-built-by{position:relative;overflow:hidden;display:inline-block;padding:9px 22px;border:1px solid rgba(245,158,11,.55);border-radius:999px;background:rgba(245,158,11,.08);color:#FCD34D;font-weight:600;font-size:.85rem;letter-spacing:.02em;text-decoration:none;cursor:pointer;box-shadow:0 0 18px rgba(245,158,11,.22);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease,background .25s ease,color .25s ease}.cs-built-by .cs-arrow{display:inline-block;margin-left:7px;font-weight:700;transition:transform .25s ease}.cs-built-by::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(252,211,77,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}.cs-built-by:hover,.cs-built-by:focus-visible{color:#FDE68A;border-color:rgba(245,158,11,.9);background:rgba(245,158,11,.14);transform:translateY(-2px);box-shadow:0 6px 22px rgba(245,158,11,.35)}.cs-built-by:hover::after,.cs-built-by:focus-visible::after{left:130%}.cs-built-by:hover .cs-arrow,.cs-built-by:focus-visible .cs-arrow{transform:translate(2px,-2px)}.cs-built-by:focus-visible{outline:3px solid #38bdf8;outline-offset:3px}.cs-built-by:active{transform:translateY(0)}@media(prefers-reduced-motion:reduce){.cs-built-by,.cs-built-by .cs-arrow,.cs-built-by::after{transition:none}.cs-built-by:hover,.cs-built-by:focus-visible{transform:none}.cs-built-by:hover .cs-arrow,.cs-built-by:focus-visible .cs-arrow{transform:none}}</style><a class="cs-built-by" href="https://228neuraledge.dev">Built by 228neuraledge.dev<span class="cs-arrow" aria-hidden="true">↗</span></a></div>
 </footer>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
