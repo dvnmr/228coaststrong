@@ -17,19 +17,19 @@ form{display:block}
 .f input[type="text"],.f input[type="email"],.f input[type="tel"],.f input[type="number"],.f input[type="date"],.f select,.f textarea{
   width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
   transition:border-color .18s ease,box-shadow .18s ease}
-.f input:hover,.f select:hover,.f textarea:hover{border-color:#9fb6bf}
-.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(11,90,122,.16);outline:none}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:#9FC3CC}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,110,138,.18);outline:none}
 .f textarea{min-height:96px;resize:vertical}
 fieldset.f{border:0;padding:0;margin:0 0 16px}
 .check{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;font-weight:500;transition:background-color .18s ease,border-color .18s ease}
-.check:hover{background:#f8f4ec;border-color:#9fb6bf}
+.check:hover{background:#E0F2F1;border-color:#9FC3CC}
 .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--green)}
-.check input:focus-visible{outline:3px solid rgba(11,90,122,.4);outline-offset:2px}
+.check input:focus-visible{outline:3px solid rgba(0,110,138,.4);outline-offset:2px}
 .req{color:#a6192e}
 .err{display:none;background:#fbe9ec;border:1px solid #eec3cb;color:#7c1223;border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:15.5px}
 .err.show{display:block}
 .btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 22px;border-radius:10px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
-.btn:focus-visible{outline:3px solid rgba(250,107,18,.55);outline-offset:2px}
+.btn:focus-visible{outline:3px solid rgba(193,144,31,.55);outline-offset:2px}
 .btn:active{transform:translateY(0);box-shadow:none}
 .btn-solid{background:var(--gold);color:var(--on-gold)}
 .btn-green{background:var(--green);color:#fff}
@@ -39,7 +39,7 @@ fieldset.f{border:0;padding:0;margin:0 0 16px}
 #ticketSection{display:none;margin-top:26px}
 #ticketSection.show{display:block}
 #ticketText{width:100%;min-height:260px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.5;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);color:var(--ink);transition:border-color .18s ease,box-shadow .18s ease}
-#ticketText:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(11,90,122,.16);outline:none}
+#ticketText:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,110,138,.18);outline:none}
 .ticket-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .dest{font-size:14.5px;color:var(--muted);margin-top:10px}
 .hidden{display:none!important}
@@ -47,11 +47,11 @@ fieldset.f{border:0;padding:0;margin:0 0 16px}
 /* Intake hero: same bayou-marsh hero as the homepage (shared .hero rules
    come from coastal.css). Only the intake-specific lines live here. */
 .hero h1{text-wrap:balance}
-.hero .glory{max-width:720px;color:var(--on-dark);font-style:italic;font-size:17px;line-height:1.6;margin:0}
-.hero .cleanswell{max-width:760px;margin:0 0 18px;box-shadow:0 12px 28px rgba(5,42,31,.35)}
+.hero .glory{max-width:720px;color:#D6E8EC;font-style:italic;font-size:17px;line-height:1.6;margin:0}
+.hero .cleanswell{max-width:760px;margin:0 0 18px;box-shadow:0 12px 28px rgba(0,43,54,.25)}
 
 /* ICC data card (Nov 10, 2026 — International Coastal Cleanup data card) */
-.cleanswell{background:#e9f1f4;border:1px solid #bcd3dc;border-radius:10px;padding:12px 14px;font-size:15.5px;margin-bottom:18px}
+.cleanswell{background:#E0F2F1;border:1px solid #B9D3DA;color:var(--ink);border-radius:10px;padding:12px 14px;font-size:15.5px;margin-bottom:18px}
 .cleanswell a{font-weight:700}
 .icc{border:1px solid var(--line);border-radius:12px;padding:18px;margin:26px 0 8px;background:#fff}
 .icc h2{font-family:"Zilla Slab",serif;font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;color:var(--ink);position:relative;padding-bottom:14px}
@@ -64,12 +64,12 @@ fieldset.f{border:0;padding:0;margin:0 0 16px}
 .counts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 16px}
 .count{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:500;font-size:15.5px}
 .count input[type="number"]{width:88px;flex:none;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--ink);transition:border-color .18s ease,box-shadow .18s ease}
-.count input[type="number"]:hover{border-color:#9fb6bf}
-.count input[type="number"]:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(11,90,122,.16);outline:none}
+.count input[type="number"]:hover{border-color:#9FC3CC}
+.count input[type="number"]:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,110,138,.18);outline:none}
 .other-row{display:grid;grid-template-columns:1fr 100px;gap:10px;margin-bottom:8px}
 .other-row input{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);transition:border-color .18s ease,box-shadow .18s ease}
-.other-row input:hover{border-color:#9fb6bf}
-.other-row input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(11,90,122,.16);outline:none}
+.other-row input:hover{border-color:#9FC3CC}
+.other-row input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,110,138,.18);outline:none}
 
 /* Cleanup resources (Nov 10, 2026 — links Sarah Weller shared) */
 .resources{border:1px solid var(--line);border-radius:12px;padding:18px;margin:26px 0 8px;background:#fff}
@@ -90,7 +90,7 @@ fieldset.f{border:0;padding:0;margin:0 0 16px}
 .icc h2{font-size:26px}
 details.secondary{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:26px 0 8px;background:var(--surface2)}
 details.secondary summary{cursor:pointer;font-weight:700;font-size:17px}
-details.secondary summary:focus-visible{outline:3px solid rgba(11,90,122,.4);outline-offset:2px}
+details.secondary summary:focus-visible{outline:3px solid rgba(0,110,138,.4);outline-offset:2px}
 details.secondary .safety{margin:14px 0 18px}
 .vol-compact{border:1px solid var(--line);border-radius:12px;padding:18px;margin:26px 0 8px;background:#fff}
 .vol-compact h2{font-family:"Zilla Slab",serif;font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;color:var(--ink);position:relative;padding-bottom:14px}

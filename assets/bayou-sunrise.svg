@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1280" width="1920" height="1280" role="img" aria-label="Illustration: sunrise over a Gulf bayou — a shrimp boat on still water, an egret in flight, marsh grass and a moss-draped cypress">
+  <title>Sunrise over the bayou — Coast Strong</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FD8EF"/>
+      <stop offset="0.42" stop-color="#E0F2F1"/>
+      <stop offset="0.78" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8A33D"/>
+      <stop offset="0.18" stop-color="#006E8A"/>
+      <stop offset="0.62" stop-color="#004455"/>
+      <stop offset="1" stop-color="#002B36"/>
+    </linearGradient>
+    <linearGradient id="channel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#006E8A"/>
+      <stop offset="1" stop-color="#002B36"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.46" r="0.85">
+      <stop offset="0.72" stop-color="#002B36" stop-opacity="0"/>
+      <stop offset="1" stop-color="#002B36" stop-opacity="0.20"/>
+    </radialGradient>
+    <g id="grass-clump">
+      <path d="M0,0 C-6,-52 -14,-84 -26,-118 C-10,-88 -2,-54 4,-8 Z"/>
+      <path d="M10,0 C10,-64 16,-104 30,-142 C34,-100 28,-56 20,-4 Z"/>
+      <path d="M22,0 C28,-44 40,-72 58,-96 C54,-58 42,-26 32,0 Z"/>
+      <path d="M-16,0 C-20,-38 -28,-62 -40,-84 C-24,-62 -12,-34 -6,0 Z"/>
+      <path d="M34,0 C42,-30 54,-48 70,-62 C60,-34 48,-12 42,0 Z"/>
+    </g>
+    <g id="cattail">
+      <path d="M0,0 C-2,-70 -1,-130 3,-186" fill="none" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-7" y="-238" width="14" height="58" rx="7"/>
+    </g>
+    <style>
+      .bob { animation: bob 6.5s ease-in-out infinite; }
+      .drift { animation: drift 13s ease-in-out infinite alternate; }
+      .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 7s ease-in-out infinite alternate; }
+      .shimmer { animation: shimmer 3.8s ease-in-out infinite alternate; }
+      .shimmer2 { animation: shimmer 4.6s ease-in-out infinite alternate-reverse; }
+      @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      @keyframes drift { from { transform: translate(0,0); } to { transform: translate(34px,-12px); } }
+      @keyframes sway { from { transform: rotate(-0.7deg); } to { transform: rotate(0.7deg); } }
+      @keyframes shimmer { from { opacity: 0.45; } to { opacity: 0.95; } }
+      @media (prefers-reduced-motion: reduce) {
+        .bob, .drift, .sway, .shimmer, .shimmer2 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- SKY -->
+  <rect x="0" y="0" width="1920" height="700" fill="url(#sky)"/>
+  <g fill="#FAF7F0">
+    <g opacity="0.85">
+      <ellipse cx="330" cy="150" rx="150" ry="30"/>
+      <ellipse cx="430" cy="128" rx="100" ry="24"/>
+      <ellipse cx="245" cy="132" rx="80" ry="20"/>
+    </g>
+    <g opacity="0.65">
+      <ellipse cx="1560" cy="110" rx="130" ry="24"/>
+      <ellipse cx="1650" cy="92" rx="82" ry="18"/>
+    </g>
+    <g opacity="0.38" fill="#FCD34D">
+      <ellipse cx="880" cy="300" rx="210" ry="26"/>
+      <ellipse cx="1010" cy="282" rx="120" ry="19"/>
+    </g>
+    <g opacity="0.55">
+      <ellipse cx="620" cy="430" rx="170" ry="20"/>
+      <ellipse cx="710" cy="416" rx="95" ry="15"/>
+    </g>
+  </g>
+
+  <!-- SUN -->
+  <circle cx="1290" cy="505" r="178" fill="#FCD34D" opacity="0.28"/>
+  <circle cx="1290" cy="505" r="140" fill="#FCD34D" opacity="0.35"/>
+  <circle cx="1290" cy="505" r="108" fill="#F59E0B"/>
+
+  <!-- GULLS -->
+  <g fill="none" stroke="#004455" stroke-width="6" stroke-linecap="round" opacity="0.75">
+    <path d="M240,300 q20,-18 42,-2 q22,-16 42,2"/>
+    <path d="M330,352 q15,-13 32,-2 q17,-12 32,2"/>
+    <path d="M1660,300 q17,-15 36,-2 q19,-13 36,2"/>
+  </g>
+
+  <!-- EGRET IN FLIGHT -->
+  <g class="drift">
+    <g transform="translate(1215,180)">
+      <!-- far wing -->
+      <path d="M205,118 C270,44 372,10 468,22 C392,52 322,88 272,124 C240,146 214,140 205,118 Z" fill="#E0F2F1"/>
+      <!-- body -->
+      <path d="M96,138 C170,112 300,110 372,132 C300,152 170,156 96,138 Z" fill="#FAF7F0"/>
+      <!-- neck + head -->
+      <path d="M104,134 C72,128 52,112 48,88 C46,72 56,60 70,62 C82,64 88,76 86,90 C84,108 96,120 116,126 Z" fill="#FAF7F0"/>
+      <!-- bill -->
+      <path d="M52,66 L-38,88 L50,84 Z" fill="#F59E0B"/>
+      <!-- near wing -->
+      <path d="M150,124 C210,36 330,-16 452,-14 C372,34 292,84 224,120 C188,138 158,140 150,124 Z" fill="#FAF7F0"/>
+      <path d="M150,124 C210,36 330,-16 452,-14" fill="none" stroke="#F59E0B" stroke-width="5" opacity="0.6" stroke-linecap="round"/>
+      <!-- trailing legs -->
+      <path d="M368,138 C404,150 434,164 456,182" fill="none" stroke="#004455" stroke-width="6" stroke-linecap="round"/>
+      <path d="M360,146 C392,162 416,178 432,196" fill="none" stroke="#004455" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- DISTANT TREELINE + LIGHTHOUSE -->
+  <path d="M0,672 L0,626 Q90,612 170,624 Q240,584 330,616 Q420,598 520,622 Q640,596 760,620 Q900,600 1030,622 Q1180,602 1330,622 Q1480,600 1600,620 L1652,620 L1658,540 L1690,540 L1696,620 Q1810,604 1920,624 L1920,672 Z" fill="#004455" opacity="0.88"/>
+  <path d="M1658,540 L1662,508 L1686,508 L1690,540 Z" fill="#004455" opacity="0.88"/>
+  <rect x="1659" y="516" width="30" height="9" fill="#004455" opacity="0.88"/>
+  <rect x="1667" y="492" width="14" height="17" fill="#FCD34D"/>
+  <path d="M1663,492 L1674,478 L1685,492 Z" fill="#004455" opacity="0.88"/>
+
+  <!-- WATER -->
+  <rect x="0" y="665" width="1920" height="360" fill="url(#water)"/>
+  <g stroke="#E0F2F1" fill="none" stroke-linecap="round" opacity="0.28">
+    <path d="M120,760 q60,-10 120,0 t120,0" stroke-width="5"/>
+    <path d="M1480,800 q60,-10 120,0 t120,0" stroke-width="5"/>
+    <path d="M240,880 q54,-9 108,0 t108,0" stroke-width="4"/>
+    <path d="M1560,930 q54,-9 108,0 t108,0" stroke-width="4"/>
+    <path d="M860,720 q48,-8 96,0 t96,0" stroke-width="4"/>
+  </g>
+  <!-- sun glitter -->
+  <g fill="#FCD34D">
+    <ellipse class="shimmer" cx="1290" cy="700" rx="150" ry="9"/>
+    <ellipse class="shimmer2" cx="1270" cy="742" rx="118" ry="8"/>
+    <ellipse class="shimmer" cx="1305" cy="786" rx="150" ry="9"/>
+    <ellipse class="shimmer2" cx="1280" cy="834" rx="104" ry="8"/>
+    <ellipse class="shimmer" cx="1300" cy="884" rx="128" ry="8"/>
+    <ellipse class="shimmer2" cx="1286" cy="936" rx="86" ry="7"/>
+    <ellipse class="shimmer" cx="1296" cy="982" rx="60" ry="6"/>
+  </g>
+
+  <!-- SHRIMP BOAT -->
+  <g class="bob">
+    <g transform="translate(330,-46)">
+      <g stroke="#E0F2F1" fill="none" opacity="0.5" stroke-linecap="round">
+        <path d="M84,974 q44,10 92,2" stroke-width="5"/>
+        <path d="M452,978 q48,8 92,-2" stroke-width="5"/>
+        <path d="M150,990 q120,14 260,-2" stroke-width="4"/>
+      </g>
+      <path d="M84,916 C200,928 340,928 476,910 L440,966 C320,978 220,978 130,966 Z" fill="#002B36"/>
+      <path d="M84,916 C200,928 340,928 476,910" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+      <rect x="318" y="856" width="96" height="62" fill="#002B36"/>
+      <rect x="334" y="868" width="26" height="20" fill="#E0F2F1" opacity="0.9"/>
+      <rect x="368" y="868" width="26" height="20" fill="#E0F2F1" opacity="0.65"/>
+      <path d="M318,856 L366,826 L414,856 Z" fill="#002B36"/>
+      <path d="M250,918 L250,716" stroke="#002B36" stroke-width="10" stroke-linecap="round"/>
+      <path d="M250,724 L118,912 M250,724 L448,906 M250,724 L250,918" stroke="#002B36" stroke-width="4" opacity="0.85"/>
+      <path d="M250,760 L96,846 M250,760 L452,852" stroke="#002B36" stroke-width="5"/>
+      <path d="M96,846 l-14,44 l30,4 Z" fill="#002B36"/>
+      <path d="M452,852 l16,42 l-30,6 Z" fill="#002B36"/>
+      <path d="M250,716 l34,10 l-34,10 Z" fill="#F59E0B"/>
+    </g>
+  </g>
+
+  <!-- BACK MARSH -->
+  <path d="M0,1010 L0,1280 L1920,1280 L1920,1018 Q1760,986 1600,1008 Q1440,1030 1290,1006 Q1120,980 950,1006 Q790,1032 620,1008 Q450,984 300,1008 Q150,1030 0,1010 Z" fill="#006E8A"/>
+  <g fill="#006E8A">
+    <use href="#grass-clump" transform="translate(180,1030) scale(0.9)"/>
+    <use href="#grass-clump" transform="translate(700,1022) scale(1)"/>
+    <use href="#grass-clump" transform="translate(1180,1028) scale(0.85)"/>
+    <use href="#grass-clump" transform="translate(1640,1024) scale(0.95)"/>
+  </g>
+
+  <!-- WINDING CHANNEL -->
+  <path d="M-20,1280 C260,1170 420,1150 700,1180 C980,1210 1150,1130 1420,1096 C1620,1072 1780,1078 1940,1052 L1940,1160 C1760,1196 1600,1196 1430,1216 C1180,1246 1010,1280 720,1268 C430,1256 220,1300 -20,1280 Z" fill="url(#channel)"/>
+  <g fill="#FCD34D">
+    <ellipse class="shimmer2" cx="520" cy="1216" rx="90" ry="7"/>
+    <ellipse class="shimmer" cx="1060" cy="1206" rx="110" ry="7"/>
+    <ellipse class="shimmer2" cx="1560" cy="1146" rx="80" ry="6"/>
+  </g>
+
+  <!-- MID MARSH -->
+  <path d="M0,1130 L0,1280 L1920,1280 L1920,1122 Q1700,1096 1480,1120 Q1260,1144 1050,1120 Q830,1096 620,1120 Q400,1146 200,1122 Q90,1110 0,1130 Z" fill="#004455"/>
+  <g fill="#004455">
+    <use href="#grass-clump" transform="translate(420,1150) scale(1.15)"/>
+    <use href="#grass-clump" transform="translate(960,1144) scale(1.05)"/>
+    <use href="#grass-clump" transform="translate(1500,1148) scale(1.2)"/>
+    <use href="#grass-clump" transform="translate(90,1156) scale(1)"/>
+  </g>
+  <g stroke="#92400E" fill="#92400E">
+    <g transform="translate(296,1160)"><path d="M0,0 C-2,-70 -1,-130 3,-186" fill="none" stroke="#004455" stroke-width="5" stroke-linecap="round"/><rect x="-7" y="-238" width="14" height="58" rx="7"/></g>
+    <g transform="translate(326,1166) scale(0.82)"><path d="M0,0 C-2,-70 -1,-130 3,-186" fill="none" stroke="#004455" stroke-width="5" stroke-linecap="round"/><rect x="-7" y="-238" width="14" height="58" rx="7"/></g>
+    <g transform="translate(1450,1152) scale(0.9)"><path d="M0,0 C-2,-70 -1,-130 3,-186" fill="none" stroke="#004455" stroke-width="5" stroke-linecap="round"/><rect x="-7" y="-238" width="14" height="58" rx="7"/></g>
+  </g>
+
+  <!-- CYPRESS + MOSS (left frame) -->
+  <g>
+    <path d="M-30,0 L132,0 C124,90 118,170 122,250 C124,300 118,340 108,372 L52,372 C62,300 56,210 34,130 C18,78 2,40 -30,0 Z" fill="#002B36"/>
+    <g transform="translate(0,14) scale(1,0.85)">
+      <path d="M30,66 C110,-8 300,-22 440,22 C550,56 606,112 592,164 C500,112 396,94 282,108 C168,122 72,110 30,66 Z" fill="#002B36"/>
+      <path d="M240,40 C330,-14 500,-16 606,34 C668,64 696,104 684,142 C596,94 486,78 384,88 C300,96 252,76 240,40 Z" fill="#002B36"/>
+    </g>
+    <g stroke="#E0F2F1" fill="none" stroke-linecap="round" opacity="0.5">
+      <path d="M180,120 q-8,60 2,118 q8,50 -2,96" stroke-width="5"/>
+      <path d="M238,112 q-6,52 2,100 q7,42 -2,80" stroke-width="4"/>
+      <path d="M308,110 q-8,58 2,110 q8,46 -2,88" stroke-width="5"/>
+      <path d="M386,118 q-6,48 2,92 q7,40 -2,74" stroke-width="4"/>
+      <path d="M452,132 q-6,42 2,82 q6,36 -2,64" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- FRONT GRASS -->
+  <g class="sway" fill="#002B36">
+    <use href="#grass-clump" transform="translate(60,1286) scale(2.1)"/>
+    <use href="#grass-clump" transform="translate(230,1286) scale(1.8)"/>
+    <use href="#grass-clump" transform="translate(470,1286) scale(2.0)"/>
+    <use href="#grass-clump" transform="translate(790,1286) scale(2.2)"/>
+    <use href="#grass-clump" transform="translate(1040,1286) scale(1.85)"/>
+    <use href="#grass-clump" transform="translate(1300,1286) scale(2.05)"/>
+    <use href="#grass-clump" transform="translate(1580,1286) scale(1.9)"/>
+    <use href="#grass-clump" transform="translate(1830,1286) scale(2.15)"/>
+  </g>
+
+  <!-- POSTER FINISH -->
+  <rect x="0" y="0" width="1920" height="1280" fill="url(#vignette)"/>
+  <rect x="26" y="26" width="1868" height="1228" fill="none" stroke="#FAF7F0" stroke-width="6" opacity="0.5"/>
+</svg>
