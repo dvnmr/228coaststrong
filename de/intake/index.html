@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Datenkarte der Küstenreinigung — Coast Strong</title>
+<title>Müllablagerung melden oder mithelfen — Coast Strong</title>
 <meta name="description" content="Melde dem Coast-Strong-Team eine Müllablagerung oder einen Ort, der Hilfe braucht — oder biete deine Hilfe an, in deiner Sprache. Das Formular bereitet eine E-Mail in deiner eigenen E-Mail-App vor.">
 <link rel="icon" href="/icon.webp" type="image/webp">
 <link rel="canonical" href="https://228coaststrong.com/de/intake/">
@@ -23,7 +23,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Barlow+Semi+Condensed:wght@600&amp;family=Zilla+Slab:wght@600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/coastal.css">
 <link rel="stylesheet" href="/intake.css">
 <script src="/intake.js" defer></script>
 </head>
@@ -36,247 +35,24 @@
     <nav class="language-switch" aria-label="Choose language"><a href="/intake/" lang="en" hreflang="en"><span class="language-flag" aria-hidden="true">🇺🇸</span><span class="language-label" lang="en">English</span></a><a href="/es/intake/" lang="es" hreflang="es"><span class="language-flag" aria-hidden="true">🇪🇸</span><span class="language-label" lang="en">Español</span></a><a href="/vi/intake/" lang="vi" hreflang="vi"><span class="language-flag" aria-hidden="true">🇻🇳</span><span class="language-label" lang="en">Tiếng Việt</span></a><a href="/fr/intake/" lang="fr" hreflang="fr"><span class="language-flag" aria-hidden="true">🇫🇷</span><span class="language-label" lang="en">Français</span></a><a href="/de/intake/" lang="de" hreflang="de" aria-current="page"><span class="language-flag" aria-hidden="true">🇩🇪</span><span class="language-label" lang="en">Deutsch</span></a><a href="/pl/intake/" lang="pl" hreflang="pl"><span class="language-flag" aria-hidden="true">🇵🇱</span><span class="language-label" lang="en">Polski</span></a></nav>
   </div>
 </nav>
-<header class="hero">
-  <img class="bg" src="/assets/bayou-marsh.webp" alt="Ein Bayou-Marschgebiet an Mississippis Golfküste im goldenen Licht — Schlickgras, gewundene ruhige Wasserläufe, mit Spanischem Moos behangene Zypressen und ein Kanadareiher im flachen Wasser" width="1920" height="1280" decoding="async" loading="eager" fetchpriority="high"/>
-  <div class="veil"></div>
-  <svg class="wave" viewbox="0 0 1440 60" preserveaspectratio="none" aria-hidden="true"><path d="M0,32 C240,60 480,0 720,24 C960,48 1200,8 1440,28 L1440,60 L0,60 Z"/></svg>
-
+<header class="pagehead">
   <div class="wrap">
     <span class="kicker">Mission Mother Earth · Bayou Watch</span>
-    <h1>Küste aufgeräumt? Zähle, was du gefunden hast.</h1>
-    <p class="sub">Ein Formular: die Datenkarte der Internationalen Küstenreinigung. Deine Zählungen fließen in den Ocean Trash Index. Nichts wird von selbst gesendet: Am Ende schreibt diese Seite deine Nachricht und öffnet sie in deiner eigenen E-Mail-App, adressiert an das Team — du drückst dort auf „Senden“. Die festen Antworten werden ins Englische übersetzt, damit das Team schnell handeln kann; alles, was du selbst schreibst, bleibt Wort für Wort erhalten, genau wie du es geschrieben hast.</p>
-      <div class="cleanswell">Gehst du raus zum Aufräumen? Erfasse deinen Müll in Clean Swell — der kostenlosen App von Ocean Conservancy. Deine Zählungen landen direkt in der weltweiten Datenbank für Meeresmüll und fließen in den Ocean Trash Index ein. <a href="https://oceanconservancy.org/cleanswell">Clean Swell herunterladen</a></div>
+    <h1>Etwas gesehen? Sag es uns. Lust zu helfen? Melde dich.</h1>
+    <p>Zwei kurze Formulare, in deiner Sprache. Keines davon sendet von selbst etwas ab: Am Ende schreibt diese Seite deine Nachricht und öffnet sie in deiner eigenen E-Mail-App, adressiert an das Team — du drückst dort auf „Senden“. Die festen Antworten werden ins Englische übersetzt, damit das Team schnell handeln kann; alles, was du selbst schreibst, bleibt Wort für Wort erhalten, genau wie du es geschrieben hast.</p>
     <p class="glory">Nachbarn schützen unser Wasser, unsere Meeresfrüchte und die Küste, die unsere Kinder erben werden. Alle Ehre gebührt Gott, aller Verdienst der Gemeinschaft.</p>
   </div>
 </header>
 <main id="main-content">
   <div class="wrap">
     <div class="card">
-      <div class="err" id="errBox" role="alert">Es gibt noch nichts zu senden — trage oben deine Zählungen ein, oder öffne unten „Nur eine illegale Ablagerung melden?“ und sag uns, was du gesehen hast und wo.</div>
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab" id="tabReport" role="tab" aria-selected="true">Müllablagerung / einen Ort melden, der Hilfe braucht</button>
+        <button type="button" class="tab" id="tabVolunteer" role="tab" aria-selected="false">Mithelfen</button>
+      </div>
+      <div class="err" id="errBox" role="alert">Bitte fülle die mit * markierten Felder aus, damit das Team deine Nachricht nutzen kann.</div>
 
       <form id="formReport" novalidate>
-      <p class="priority-note">★ Das Formular, das zählt — deine Zahlen fließen in den Ocean Trash Index.</p>
-      <section class="icc">
-        <h2>Daten der Säuberung — Datenkarte der Internationalen Küstensäuberung</h2>
-        <p class="icc-intro">Zählst du, was du aufgesammelt hast? Das sind die genauen Gegenstände auf Ocean Conservancy's Datenkarte für Freiwillige zu Meeresmüll (2021). Trage Zahlen nur dort ein, wo du gezählt hast — leer bedeutet null. Deine Zählungen stehen in deiner E-Mail auf Englisch, bereit zur Eingabe in Clean Swell oder zum Senden an Ocean Conservancy unter cleanup@oceanconservancy.org.</p>
-        <div class="f">
-          <label for="iDate">Datum der Säuberung</label>
-          <input type="date" id="iDate">
-        </div>
-        <div class="f">
-          <label for="iSite">Name des Säuberungsortes</label>
-          <input type="text" id="iSite">
-        </div>
-        <div class="frow">
-          <div class="f">
-            <label for="iEnv">Art des Umfelds</label>
-            <select id="iEnv">
-              <option value="" data-en="">Wählen…</option>
-              <option value="Salzwasser (Ozean/Bucht/Ästuar)" data-en="Saltwater (Ocean/Bay/Estuary)">Salzwasser (Ozean/Bucht/Ästuar)</option>
-              <option value="Süßwasser (Fluss/Bach/See)" data-en="Freshwater (River/Stream/Lake)">Süßwasser (Fluss/Bach/See)</option>
-              <option value="Binnenland (kein Gewässer vorhanden)" data-en="Inland (No Water Body Present)">Binnenland (kein Gewässer vorhanden)</option>
-            </select>
-          </div>
-          <div class="f">
-            <label for="iMode">Art der Datenerfassung</label>
-            <select id="iMode">
-              <option value="" data-en="">Wählen…</option>
-              <option value="Land (Strand, Küste oder Binnenland)" data-en="Land (beach, shoreline or inland)">Land (Strand, Küste oder Binnenland)</option>
-              <option value="Unter Wasser" data-en="Underwater">Unter Wasser</option>
-              <option value="Wasserfahrzeug (Motorboot, Segelboot, Kajak oder Kanu)" data-en="Watercraft (powerboat, sailboat, kayak or canoe)">Wasserfahrzeug (Motorboot, Segelboot, Kajak oder Kanu)</option>
-            </select>
-          </div>
-        </div>
-        <fieldset class="f">
-          <legend>Freiwillige auf dieser Karte</legend>
-          <div class="frow">
-            <div class="f">
-              <label for="iAdults">Erwachsene</label>
-              <input type="number" id="iAdults" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="f">
-              <label for="iChildren">Kinder (unter 12)</label>
-              <input type="number" id="iChildren" min="0" step="1" inputmode="numeric">
-            </div>
-          </div>
-        </fieldset>
-        <div class="f">
-          <label for="iUnusual">Ungewöhnlichster gefundener Gegenstand</label>
-          <input type="text" id="iUnusual">
-        </div>
-        <fieldset class="icc-group">
-          <legend>Am häufigsten zu findende Gegenstände</legend>
-          <div class="counts">
-            <label class="count"><span>Einkaufstüten (Plastik)</span><input type="number" class="iccCount" data-en="Grocery bags (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Andere Tüten (Plastik)</span><input type="number" class="iccCount" data-en="Other bags (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Getränkeflaschen (Glas)</span><input type="number" class="iccCount" data-en="Beverage bottles (glass)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Getränkeflaschen (Plastik)</span><input type="number" class="iccCount" data-en="Beverage bottles (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Getränkedosen</span><input type="number" class="iccCount" data-en="Beverage cans" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Getränkebeutel</span><input type="number" class="iccCount" data-en="Beverage sachets/pouches" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Flaschenverschlüsse (Metall)</span><input type="number" class="iccCount" data-en="Bottle caps (metal)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Flaschenverschlüsse (Plastik)</span><input type="number" class="iccCount" data-en="Bottle caps (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Zigarettenstummel</span><input type="number" class="iccCount" data-en="Cigarette butts" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Becher, Teller (Schaumstoff)</span><input type="number" class="iccCount" data-en="Cups, plates (foam)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Becher, Teller (Papier)</span><input type="number" class="iccCount" data-en="Cups, plates (paper)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Becher, Teller (Plastik)</span><input type="number" class="iccCount" data-en="Cups, plates (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Lebensmittelbehälter (Schaumstoff)</span><input type="number" class="iccCount" data-en="Food containers (foam)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Lebensmittelbehälter (Plastik)</span><input type="number" class="iccCount" data-en="Food containers (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Lebensmittelverpackungen (Süßigkeiten, Chips usw.)</span><input type="number" class="iccCount" data-en="Food wrappers (candy, chips, etc.)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Deckel (Plastik)</span><input type="number" class="iccCount" data-en="Lids (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Strohhalme/Rührstäbchen (Plastik)</span><input type="number" class="iccCount" data-en="Straws/stirrers (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Besteck (Plastik)</span><input type="number" class="iccCount" data-en="Utensils (plastic)" data-group="Most likely to find items" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Angeln und Bootfahren</legend>
-          <div class="counts">
-            <label class="count"><span>Leinen, Netze, Fallen, Seile usw.</span><input type="number" class="iccCount" data-en="Line, nets, traps, rope, etc." data-group="Fishing &amp; boating" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Schaumstoffteile von Stegen</span><input type="number" class="iccCount" data-en="Foam dock pieces" data-group="Fishing &amp; boating" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Verpackungsmaterial</legend>
-          <div class="counts">
-            <label class="count"><span>Sixpackhalter</span><input type="number" class="iccCount" data-en="6-pack holders" data-group="Packaging material" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Schaumstoffverpackung</span><input type="number" class="iccCount" data-en="Foam packaging" data-group="Packaging material" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Andere Plastikflaschen (Öl, Bleichmittel usw.)</span><input type="number" class="iccCount" data-en="Other plastic bottles (oil, bleach, etc.)" data-group="Packaging material" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Umreifungsbänder</span><input type="number" class="iccCount" data-en="Strapping bands" data-group="Packaging material" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Körperhygiene</legend>
-          <div class="counts">
-            <label class="count"><span>Kondome</span><input type="number" class="iccCount" data-en="Condoms" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Wattestäbchen</span><input type="number" class="iccCount" data-en="Cotton bud sticks (swabs)" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Windeln</span><input type="number" class="iccCount" data-en="Diapers" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Handschuhe und Masken (PSA)</span><input type="number" class="iccCount" data-en="Gloves &amp; masks (PPE)" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Spritzen</span><input type="number" class="iccCount" data-en="Syringes" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Tampons und Applikatoren</span><input type="number" class="iccCount" data-en="Tampons &amp; applicators" data-group="Personal hygiene" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Illegale Entsorgung</legend>
-          <div class="counts">
-            <label class="count"><span>Haushaltsgeräte</span><input type="number" class="iccCount" data-en="Appliances" data-group="Illegal dumping" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Baumaterialien</span><input type="number" class="iccCount" data-en="Construction materials" data-group="Illegal dumping" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Reifen</span><input type="number" class="iccCount" data-en="Tires" data-group="Illegal dumping" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Andere Gegenstände/Abfälle</legend>
-          <div class="counts">
-            <label class="count"><span>Luftballons</span><input type="number" class="iccCount" data-en="Balloons" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Kleidung</span><input type="number" class="iccCount" data-en="Clothing" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>E-Zigaretten</span><input type="number" class="iccCount" data-en="E-cigarettes" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Elektroschrott (Telefone, Batterien)</span><input type="number" class="iccCount" data-en="Electronic waste (phones, batteries)" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Schuhwerk (Schuhe/Hausschuhe)</span><input type="number" class="iccCount" data-en="Footwear (shoes/slippers)" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Papiertüten</span><input type="number" class="iccCount" data-en="Paper bags" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Tabakprodukte (Feuerzeuge, Zigarrenstummel, Papier)</span><input type="number" class="iccCount" data-en="Tobacco products (lighters, cigar tips, wrap)" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Spielzeug</span><input type="number" class="iccCount" data-en="Toys" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Anderer Plastikabfall</span><input type="number" class="iccCount" data-en="Other plastic waste" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-            <label class="count"><span>Anderer Abfall (Metall, Papier usw.)</span><input type="number" class="iccCount" data-en="Other waste (metal, paper, etc.)" data-group="Other items/debris" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Kleiner Müll unter 2,5 cm</legend>
-          <div class="counts">
-            <label class="count"><span>Plastik-/Schaumstoffstücke</span><input type="number" class="iccCount" data-en="Plastic/foam pieces" data-group="Tiny trash less than 2.5 cm" min="0" step="1" inputmode="numeric"></label>
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Andere, nicht aufgeführte Gegenstände</legend>
-          <div class="other-row"><input type="text" class="iccOtherName" placeholder="Gegenstand"><input type="number" class="iccOtherCount" min="0" step="1" inputmode="numeric" aria-label="Anzahl"></div>
-          <div class="other-row"><input type="text" class="iccOtherName" placeholder="Gegenstand"><input type="number" class="iccOtherCount" min="0" step="1" inputmode="numeric" aria-label="Anzahl"></div>
-          <div class="other-row"><input type="text" class="iccOtherName" placeholder="Gegenstand"><input type="number" class="iccOtherCount" min="0" step="1" inputmode="numeric" aria-label="Anzahl"></div>
-          <div class="other-row"><input type="text" class="iccOtherName" placeholder="Gegenstand"><input type="number" class="iccOtherCount" min="0" step="1" inputmode="numeric" aria-label="Anzahl"></div>
-          <div class="other-row"><input type="text" class="iccOtherName" placeholder="Gegenstand"><input type="number" class="iccOtherCount" min="0" step="1" inputmode="numeric" aria-label="Anzahl"></div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Totes/verletztes Tier</legend>
-          <div class="f">
-            <label for="iAnimalType">Tierart</label>
-            <input type="text" id="iAnimalType">
-          </div>
-          <div class="frow">
-            <div class="f">
-              <label for="iAnimalStatus">Zustand</label>
-              <select id="iAnimalStatus">
-                <option value="" data-en="">Wählen…</option>
-                <option value="Tot" data-en="Dead">Tot</option>
-                <option value="Verletzt" data-en="Injured">Verletzt</option>
-              </select>
-            </div>
-            <div class="f">
-              <label for="iAnimalEntangled">Verfangen</label>
-              <select id="iAnimalEntangled">
-                <option value="" data-en="">Wählen…</option>
-                <option value="Ja" data-en="Yes">Ja</option>
-                <option value="Nein" data-en="No">Nein</option>
-              </select>
-            </div>
-          </div>
-          <div class="f">
-            <label for="iAnimalItem">Art des Verfangungsgegenstands</label>
-            <input type="text" id="iAnimalItem">
-          </div>
-        </fieldset>
-        <fieldset class="icc-group">
-          <legend>Zusammenfassung der Säuberung</legend>
-          <div class="f">
-            <label for="iBags">Anzahl gefüllter Müllsäcke</label>
-            <input type="number" id="iBags" min="0" step="1" inputmode="numeric">
-          </div>
-          <div class="frow">
-            <div class="f">
-              <label for="iWeight">Gewicht des gesammelten Mülls</label>
-              <input type="number" id="iWeight" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="f">
-              <label for="iWeightUnit">Einheit</label>
-              <select id="iWeightUnit">
-                <option value="lbs" data-en="lbs">lbs</option>
-                <option value="kgs" data-en="kgs">kgs</option>
-              </select>
-            </div>
-          </div>
-          <div class="frow">
-            <div class="f">
-              <label for="iDistance">Gereinigte Strecke</label>
-              <input type="number" id="iDistance" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="f">
-              <label for="iDistanceUnit">Einheit</label>
-              <select id="iDistanceUnit">
-                <option value="miles" data-en="miles">miles</option>
-                <option value="km" data-en="km">km</option>
-              </select>
-            </div>
-          </div>
-          <div class="frow">
-            <div class="f">
-              <label for="iArea">Gereinigte Fläche</label>
-              <input type="number" id="iArea" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="f">
-              <label for="iAreaUnit">Einheit</label>
-              <select id="iAreaUnit">
-                <option value="miles²" data-en="miles²">miles²</option>
-                <option value="km²" data-en="km²">km²</option>
-              </select>
-            </div>
-          </div>
-        </fieldset>
-        <div class="f">
-          <label for="rName">Dein Name (freiwillig)</label>
-          <input type="text" id="rName" autocomplete="name">
-        </div>
-        <div class="f">
-          <label for="rContact">E-Mail oder Telefon (freiwillig — nur, wenn du eine Antwort möchtest)</label>
-          <input type="text" id="rContact" autocomplete="email">
-        </div>
-      </section>
-      <details class="secondary" id="dumpDetails">
-        <summary>Nur eine illegale Ablagerung melden? Ein paar kurze Angaben</summary>
         <div class="safety">Bleib sicher: Nähere dich niemals jemandem, der Müll ablädt, und fasse keine Ablagerungen an, die scharf, chemisch oder elektrisch sein könnten. Fotos aus sicherer Entfernung genügen. Wenn jemand in Gefahr ist, rufe zuerst die 911 an.</div>
         <div class="f">
           <label for="rWhat">Was hast du gesehen? <span class="req" aria-hidden="true">*</span></label>
@@ -310,43 +86,58 @@
           <label for="rDetails">Noch etwas, das das Team wissen sollte?</label>
           <textarea id="rDetails" placeholder="Schreib in deinen eigenen Worten — wir übernehmen sie genau so, wie du sie schreibst."></textarea>
         </div>
-      </details>
+        <div class="f">
+          <label for="rName">Dein Name (freiwillig)</label>
+          <input type="text" id="rName" autocomplete="name">
+        </div>
+        <div class="f">
+          <label for="rContact">E-Mail oder Telefon (freiwillig — nur, wenn du eine Antwort möchtest)</label>
+          <input type="text" id="rContact" autocomplete="email">
+        </div>
         <button type="submit" class="btn btn-solid">Meine Nachricht erstellen</button>
       </form>
 
-      <section class="vol-compact" id="volSection">
-        <h2>Lust, als Freiwilliger mitzuhelfen? Melde dich.</h2>
-        <p class="vol-intro">Dein Name und deine E-Mail — mehr braucht es nicht, um dabei zu sein.</p>
-        <form id="formVolunteer" novalidate>
-          <div class="frow">
-            <div class="f">
-              <label for="vName">Dein Name <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="vName" autocomplete="name" required>
-            </div>
-            <div class="f">
-              <label for="vContact">E-Mail oder Telefon <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="vContact" autocomplete="email" required>
-            </div>
-          </div>
-          <button type="submit" class="btn btn-solid">Ich melde mich</button>
-        </form>
-      </section>
+      <form id="formVolunteer" class="hidden" novalidate>
+        <div class="f">
+          <label for="vName">Dein Name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="vName" autocomplete="name" required>
+        </div>
+        <div class="f">
+          <label for="vContact">E-Mail oder Telefon <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="vContact" autocomplete="email" required>
+        </div>
+        <div class="f">
+          <label for="vCity">Deine Stadt</label>
+          <input type="text" id="vCity" autocomplete="address-level2">
+        </div>
+        <fieldset class="f">
+          <legend>Wie möchtest du helfen? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="check"><input type="checkbox" class="vHelp" value="Aufräumteam" data-en="Cleanup crew"> Aufräumteam</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Fotos und Dokumentation" data-en="Photos and documentation"> Fotos und Dokumentation</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Material und Transport" data-en="Supplies and hauling"> Material und Transport</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Öffentlichkeitsarbeit und Weitersagen" data-en="Outreach and spreading the word"> Öffentlichkeitsarbeit und Weitersagen</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Schülerprojekte" data-en="Student projects"> Schülerprojekte</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Mit einer Klasse oder Gruppe kommen" data-en="Bring a classroom or group"> Mit einer Klasse oder Gruppe kommen</label>
+              <label class="check"><input type="checkbox" class="vHelp" value="Etwas anderes" data-en="Something else"> Etwas anderes</label>
+        </fieldset>
+        <div class="f">
+          <label for="vAvail">Wann hast du normalerweise Zeit?</label>
+          <select id="vAvail">
+              <option value="" data-en="">Bitte wählen…</option>
+              <option value="Wochentags morgens" data-en="Weekday mornings">Wochentags morgens</option>
+              <option value="Wochentags nachmittags" data-en="Weekday afternoons">Wochentags nachmittags</option>
+              <option value="Wochentags abends" data-en="Weekday evenings">Wochentags abends</option>
+              <option value="Am Wochenende" data-en="Weekend days">Am Wochenende</option>
+              <option value="Unterschiedlich — frag mich einfach" data-en="It varies — ask me">Unterschiedlich — frag mich einfach</option>
+          </select>
+        </div>
+        <div class="f">
+          <label for="vNotes">Noch etwas, das wir wissen sollten?</label>
+          <textarea id="vNotes" placeholder="Schreib in deinen eigenen Worten — wir übernehmen sie genau so, wie du sie schreibst."></textarea>
+        </div>
+        <button type="submit" class="btn btn-solid">Meine Nachricht erstellen</button>
+      </form>
 
-
-      <!-- ICC data-card strings below: DRAFT translation — needs a native-speaker check before this is called final. The email ticket always uses the English data-en values, so the data stays correct in every language. -->
-      <section class="resources">
-        <h2>Säuberungsmaterial — von Ocean Conservancy</h2>
-        <p>Sarah Weller, Associate Director der International Coastal Cleanup bei Ocean Conservancy, hat diese Materialien mit Coast Strong geteilt. Sie zeigen genau, wie man sammelt und benennt, was man findet.</p>
-        <ul class="res-list">
-          <li><a href="https://www.dropbox.com/scl/fo/kq7wrv5tbjw16xmgamxtu/ADQpBpc4N1XduarSoXx8dqU?rlkey=til00776ge3qwlioo4p9ifvyv&amp;st=e6021z3n&amp;dl=0" target="_blank" rel="noopener">Anleitungen zur Datenerfassung bei Säuberungen — wie man Daten sammelt und erfasst</a></li>
-          <li><a href="https://www.dropbox.com/scl/fi/ntuqitrnjqb95881rgs3g/2025_ItemGlossary_Guide.pdf?rlkey=jti9v4ibi1v0hkj1a0m4zezp7&amp;st=qdy5e2xi&amp;dl=0" target="_blank" rel="noopener">Glossar der Müllgegenstände (2025) — was jeder Eintrag auf der Datenkarte bedeutet</a></li>
-          <li><a href="https://www.youtube.com/watch?v=Xikg9piD5c4&amp;t=6s" target="_blank" rel="noopener">Clean-Swell-App — 7-minütiges Tutorial-Video</a></li>
-          <li><a href="https://oceanconservancy.org/cleanswell" target="_blank" rel="noopener">Clean Swell — die kostenlose App von Ocean Conservancy</a></li>
-          <li><a href="https://www.dropbox.com/scl/fo/btqgb1h5yr2tzlh72jdlm/AITStLzIkyfTQgutSVeW8xk?rlkey=01xp0h1mfwxliqlkd08wct1ke&amp;st=5zlapdgh&amp;dl=0" target="_blank" rel="noopener">Koordinator-Toolkit 2026 (ICC-Newsletter Oktober 2026)</a></li>
-          <li><a href="https://bit.ly/ICC_CoordinatorToolkits" target="_blank" rel="noopener">ICC-Koordinator-Toolkits — aktuelle und frühere Toolkits</a></li>
-          <li><a href="https://www.facebook.com/groups/coastalcleanup" target="_blank" rel="noopener">Facebook-Gruppe der ICC-Koordinatoren</a></li>
-        </ul>
-      </section>
       <section id="ticketSection" aria-live="polite">
         <h2>Deine Nachricht — bereit zum Senden</h2>
         <p>Das ist genau die Nachricht, die das Team erhält. Die festen Antworten erscheinen auf Englisch; deine eigenen Worte bleiben exakt so erhalten, wie du sie geschrieben hast.</p>
@@ -363,21 +154,8 @@
 </main>
 <footer>
   <div class="wrap">
-    <h2>Für jede Familie<br/>an dieser Küste.</h2>
-    <p class="ded">Dieser Einsatz gilt jeder Familie, die in diesem Wasser fischt, von diesem Wasser lebt und dieses Wasser einmal erben wird. Es geht um die Gemeinschaft — und darum, die Dinge gemeinsam zum Besseren zu wenden.</p>
-    <p class="ded" style="font-style:italic">„Solange Plastik in unserem Wasser liegt, wird es Nachbarn geben, die darin stehen und es herausholen — gemeinsam.“</p>
-    <div class="creed">
-      <p>Keine Aufgabe zu groß</p>
-      <p>Keine Grenze zu weit</p>
-      <p>Wir sind Amerikaner</p>
-      <p>Wir sind stolz.</p>
-    </div>
-    <div class="hash">#Starke Küste</div><nav id="footerMap" class="footer-map" aria-label="Starke Küste entdecken"><h3>Starke Küste entdecken</h3><div class="footer-columns"><div class="footer-column"><h4>Mitmachen</h4><a href="/#signup">So kannst du helfen</a><a href="/#kids">Küstenkinder</a><a href="/#report">Müllablagerung melden</a><a href="/#feedback">Ideen und Rückmeldungen</a></div><div class="footer-column"><h4>Die Küste entdecken</h4><a href="/#receipts">Gemeinschaftsprotokoll</a><a href="/#network">Netzwerk</a><a href="/#watches">Die Küstenwachen</a><a href="/#water">Unser Wasser</a><a href="/#journal">Journal und Ratgeber</a></div><div class="footer-column"><h4>Über Starke Küste</h4><a href="/#top">Zurück nach oben</a><a href="/#start">Hier anfangen</a><a href="/#faq">Fragen und Antworten</a><a href="/#sponsors">Unsere Sponsoren</a></div></div></nav><p class="footer-support">Website-Betreuung: <a href="https://228mooreelectric.com/">Moore Electric</a> · <a href="tel:+12282249150">(228) 224-9150</a><br>Moore Electric betreut diese Website und übernimmt die Domainregistrierung.</p>
-    <p style="margin:0 0 14px"><a href="/#signup" style="color:#ef8f4c;font-weight:700">Bei Bayou-Wacht mitmachen →</a>  ·  <a href="/#report" style="color:#ef8f4c;font-weight:700">Müllablagerung melden →</a>  ·  <a href="/#receipts" style="color:#ef8f4c;font-weight:700">Gemeinschaftsprotokoll →</a></p>
-    <p style="margin:0 0 14px">E-Mail an das Team: <a href="/cdn-cgi/l/email-protection#85b7b7bde6eae4f6f1f6f1f7eaebe2c5e2e8e4ece9abe6eae8" style="color:#ef8f4c;font-weight:700"><span class="__cf_email__" data-cfemail="fdcfcfc59e929c8e898e898f92939abd9a909c9491d39e9290">[email&#160;protected]</span></a></p>
-    <p class="fine">Starke Küste — Zentrale der Bayou-Wacht ist eine Gemeinschaftsseite für Mississippis Golfküste. Die Kontaktdaten der Behörden und Organisationen stammen von offiziellen öffentlichen Seiten, recherchiert am 15. Oktober 2026. Diese Seite übermittelt oder speichert keine Meldungen und versendet nichts in deinem Namen. Für Fragen zur Teilnahme und zur Unterstützung nutze die E-Mail-Links oben. Prüfe und versende die Nachricht über deine eigene E-Mail-App; diese Seite hat keine Anmeldedatenbank. Prüfe bei Veranstaltungen offizieller Programme die Angaben auf deren eigenen offiziellen Seiten.</p>
-    <p class="fine" style="margin-top:18px;border-top:1px solid rgba(255,255,255,.25);padding-top:14px"><em>Eine kurze Anmerkung zum Anfang: Starke Küste begann mit einem Nachbarn aus Biloxi, Devin Moore. Er fand am 15. Oktober 2026 den weggeworfenen Fernseher im Marschland des Bayou Bernard Park und holte ihn heraus. Er begann damit für seine Familie — für Hazel Moore, für Albert Rhett Moore, für Jamie Jarvis Gilbert, für Michelle Gilbert, für Brett Moore und für Sharon Moore — und das ist alles, was diese Seite über ihn erzählt. Es ging nie um ihn. Es geht um die Gemeinschaft und darum, Dinge zum Besseren zu wenden.</em></p>
-    <p><a class="back-top" href="/#top">Nach oben ↑</a></p>
+    <p>Nachbarn schützen unser Wasser, unsere Meeresfrüchte und die Küste, die unsere Kinder erben werden. Alle Ehre gebührt Gott, aller Verdienst der Gemeinschaft.</p>
+    <div class="hash">#COASTSTRONG</div>
   </div>
 </footer>
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"42e259363e0948a784881d13c9f0abe3","r":1,"spa":2}' crossorigin="anonymous"></script>
