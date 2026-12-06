@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light"/>
-<link rel="icon" href="/icon.webp" type="image/webp"/>
+<link rel="icon" href="data:,"/>
 <title>Costa Fuerte — Vecinos que protegen nuestra costa</title>
 <meta name="description" content="Vecinos que cuidan la costa de Mississippi. Encuentra cómo ayudar, aprende en familia, denuncia vertidos de forma segura o pregunta cómo patrocinar a Costa Fuerte.">
 <meta name="coast-strong-build" content="001-ALPHA-R3-APPROVED-APPEARANCE-20261027">
@@ -263,6 +263,12 @@ html[lang=vi] h1,html[lang=vi] h2,html[lang=vi] h3,html[lang=vi] .brand,html[lan
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}}
 @media print{.language-switch,.quick-start{display:none!important}}
 
+/* Shared traction panel: calm motion, existing marsh palette. */
+.traction{padding:30px 0 36px;background:var(--surface2);border-bottom:1px solid var(--line)}
+.traction h2{font-size:clamp(28px,4vw,40px)}
+.traction .factrow{margin-top:18px}.traction .fact b{font-variant-numeric:tabular-nums;font-size:clamp(32px,5vw,44px)}
+.traction details{font-size:14px}.traction summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.traction[data-state=unavailable] .fact b{opacity:.65}
 .btn,.start-card,.language-switch a{transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.btn,.start-card,.language-switch a{transition:none}}
@@ -330,9 +336,6 @@ summary{min-height:44px}
 <style id="coast-approved-appearance-20261027">
 /* Approved screenshot appearance: fixed coastal-blue hero in every color mode. */
 :root{--gold:#fa6b12;--on-gold:#102b3a}
-/* fix-all: separator between brand name and Bayou Watch, matching the
-   English homepage's literal ' · ' (translated brands jammed them together). */
-.brand .brand-watch::before{content:" \00B7 ";color:var(--ink)}
 nav.top{background:#fbfaf7}
 .hero{background:#082e40}
 .hero .veil{background:linear-gradient(180deg,rgba(5,39,55,.86) 0%,rgba(5,39,55,.90) 62%,rgba(5,39,55,.95) 100%)}
@@ -346,10 +349,6 @@ nav.top{background:#fbfaf7}
 @media(max-width:740px){
  .language-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px;justify-content:stretch;padding:4px 0 8px}
  .language-switch a{min-width:0;min-height:44px;padding:10px 4px;font-size:14px;gap:10px;white-space:nowrap}
- /* fix-all: on narrow screens the language row lives inside the menu, so the
-    sticky header is one slim row (brand + Menu) until the menu opens. */
- .menu-ready .language-switch{display:none}
- .menu-ready nav.top.nav-open .language-switch{display:grid;order:5}
  .hero .wrap{padding-top:34px}
  .hero-brand{font-size:25px;margin-top:20px}
 }
@@ -394,12 +393,11 @@ nav.top{background:#fbfaf7}
     
   </div>
 </header>
-
+<section class="traction" id="traction" aria-labelledby="tractionTitle" data-state="connecting"><div class="wrap"><p class="eyebrow">Costa Fuerte en directo</p><h2 id="tractionTitle">Mira crecer a nuestra comunidad.</h2><p class="formnote">Cada visita es otra oportunidad de cuidar a la Madre Tierra.</p><div class="factrow"><div class="fact"><b data-activity="totalViews">—</b><span>Vistas desde el inicio del recuento</span></div><div class="fact"><b data-activity="todayViews">—</b><span>Vistas de hoy · hora Central</span></div><div class="fact"><b data-activity="activeSessions">—</b><span>Sesiones activas · últimos 2 minutos</span></div></div><p class="formnote" data-activity-status role="status">Conectando con la actividad en directo…</p><p class="formnote" data-activity-since>El recuento comienza con la primera vista registrada.</p><details><summary>Cómo contamos</summary><p class="formnote">Los números reflejan cargas de página registradas, no personas individuales. Recargar o cambiar de idioma añade una vista; las pestañas separadas pueden contar como sesiones distintas. El tráfico automatizado y el bloqueo del seguimiento pueden afectar al recuento. Se actualiza cada 30 segundos mientras esta página está visible.</p></details></div></section>
 
 <section class="quick-start" id="start"><div class="wrap"><p class="eyebrow">Empieza aquí</p><p class="formnote">Muchas manos. Una sola costa. Más fuertes juntos.</p><div class="start-grid"><a class="start-card" href="#signup"><span class="start-number">01</span><strong>Encuentra tu lugar</strong><span>Estudiantes, docentes, familias y vecinos: elige cómo ayudar.</span></a><a class="start-card" href="#kids"><span class="start-number">02</span><strong>Aprendamos juntos</strong><span>Prueba una actividad para cuidar la costa con un familiar o docente.</span></a><a class="start-card" href="#journal"><span class="start-number">03</span><strong>Sigue el trabajo</strong><span>Lee guías prácticas, comparte ideas y descubre los próximos pasos.</span></a></div></div></section>
 
 <section class="coast-flags" aria-labelledby="coast-flags-heading">
-  <div class="wrap">
   <div class="coast-flags__heading">
     <p class="coast-flags__eyebrow">Costa Fuerte</p>
     <h2 id="coast-flags-heading">Nuestra tierra. Nuestro país.</h2>
@@ -418,7 +416,6 @@ nav.top{background:#fbfaf7}
       </div>
       <figcaption>Mississippi</figcaption>
     </figure>
-  </div>
   </div>
 </section>
 
@@ -456,7 +453,7 @@ nav.top{background:#fbfaf7}
     <div class="factrow">
       <div class="fact"><b>9.75 toneladas</b><span>Desechos retirados de Gulfport Lake / Industrial Seaway y Bayou Bernard en jornadas anteriores de Renew Our Rivers (4.5 + 5.25 toneladas): este sistema es un lugar de vertidos conocido y documentado.</span></div>
       <div class="fact"><b>9 lugares</b><span>En la lista oficial de Coastal Cleanup de 2026: todos son playas, puertos, muelles o zonas de parques junto al agua.</span></div>
-      <div class="fact"><b>Lo siguiente</b><span>Los lugares de los bayous aún no están en esa lista. Los bayous son donde más puede ayudar un equipo vecinal, y ahí es precisamente donde Costa Fuerte colabora.</span></div>
+      <div class="fact"><b>0</b><span>Lugares de los bayous incluidos hasta ahora en esa lista. Los bayous son donde más puede ayudar un equipo vecinal, y ahí es precisamente donde Costa Fuerte colabora.</span></div>
     </div>
   </div>
 </section>
@@ -508,8 +505,10 @@ ESTADO: [denunciado ante ORGANISMO por CANAL a las HORA: completar una vez prese
       </ol>
       <p class="learning-note">Fuente: <a href="https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/illegal-dumping/" target="_blank" rel="noopener">guía del MDEQ sobre vertidos ilegales</a>, consultada el 25 de octubre de 2026. No te enfrentes a las personas, no las sigas ni las identifiques públicamente.</p>
     </details>
-    <p class="intake-link" style="margin-top:14px"><a class="btn btn-solid" href="/es/intake/?type=report">Usa el formulario para denunciar un sitio</a></p>
   </div>
+
+
+<p class="intake-link" style="margin-top:14px"><a class="btn btn-solid" href="/es/intake/?type=report">Usa el formulario para denunciar un sitio</a></p>
 </section>
 
 <!-- RECEIPTS -->
@@ -530,11 +529,6 @@ RESPUESTA:           [qué dijo o hizo el organismo: actualizar al recibir respu
 SEGUIMIENTO ENVIADO: [fecha + canal, o "aún no se ha enviado"]</pre>
         <p><button class="copybtn" data-copy="receiptTemplate">Copiar la plantilla de registro</button><span class="copied" id="receiptCopied"></span></p>
         <p class="muted" style="font-size:15px">La primera entrada ya está escrita: el hallazgo de Bayou Bernard Park, fotografiado y denunciado el 15 de octubre, la Constancia #001. Cada llamada y correo posterior se anota en esa misma entrada.</p>
-        <details class="org" style="margin-top:14px"><summary>Constancia #001 — 15 oct 2026 · Bayou Bernard Park <span class="tagchip">Registrada</span></summary><div class="body"><pre class="template" style="margin:0">COSTA FUERTE — CONSTANCIA #001
-FECHA/HORA:          15 de octubre de 2026
-UBICACIÓN:           Bayou Bernard Park (James Hill Park), 1890 Switzer Rd, Gulfport
-HECHOS DENUNCIADOS:  Televisor abandonado y plástico grueso en la marisma (desemboca en Mississippi Sound)
-ESTADO:              Fotografiado, denunciado, retirado y registrado — entrada fundacional de Costa Fuerte</pre></div></details>
       </div>
       <div>
         <h3 style="margin-top:0">Seguimiento: cómo lograr que una denuncia avance</h3>
@@ -814,8 +808,9 @@ ESTADO:              Fotografiado, denunciado, retirado y registrado — entrada
     </div>
     <p class="route-note">Estos enlaces abren tu aplicación de correo. Revisa y envía el mensaje desde allí; esta página no envía ni almacena tus datos. También puedes escribir directamente a <a href="/cdn-cgi/l/email-protection#0e3c3c366d616f7d7a7d7a7c6160694e69636f6762206d6163"><span class="__cf_email__" data-cfemail="5567676d363a3426212621273a3b32153238343c397b363a38">[email&#160;protected]</span></a>. No envíes datos privados de menores ni información médica.</p>
     <details class="law-steps"><summary>¿Por dónde puedo empezar?</summary><p>Propón una idea a tu madre, padre, docente o a un amigo: aprender sobre el bayou, diseñar un volante y pedir permiso antes de publicarlo, o pedir a un adulto que coordine una limpieza. Los adultos pueden usar la <a href="https://coastalcleanup.extension.msstate.edu/contact-us/request-bin" target="_blank" rel="noopener">solicitud de contenedores de suministros de Mississippi Coastal Cleanup</a>; la disponibilidad y la aprobación dependen de ese programa.</p><p><strong>Por el momento no hay ninguna limpieza de Costa Fuerte confirmada.</strong> Sumarte a la conversación expresa tu interés; no es una inscripción a un evento. Antes de invitar a alguien a asistir, las actividades confirmadas incluirán fecha, hora, lugar, contacto de un adulto y un plan ante las condiciones meteorológicas.</p></details>
-    <p class="intake-link" style="margin-top:14px"><a class="btn btn-solid" href="/es/intake/?type=volunteer">Usa el formulario para ser voluntario</a></p>
   </div>
+
+<p class="intake-link" style="margin-top:14px"><a class="btn btn-solid" href="/es/intake/?type=volunteer">Usa el formulario para ser voluntario</a></p>
 </section>
 <section class="alt" id="kids">
   <div class="wrap">
@@ -910,7 +905,7 @@ ESTADO:              Fotografiado, denunciado, retirado y registrado — entrada
       <p>Somos estadounidenses</p>
       <p>Y estamos orgullosos.</p>
     </div>
-    <div class="hash">#COSTAFUERTE</div><nav id="footerMap" class="footer-map" aria-label="Explora Costa Fuerte"><h3>Explora Costa Fuerte</h3><div class="footer-columns"><div class="footer-column"><h4>Participa</h4><a href="#signup">Formas de ayudar</a><a href="#kids">Pequeños de la Costa</a><a href="#report">Denunciar vertidos</a><a href="#feedback">Ideas y comentarios</a></div><div class="footer-column"><h4>Explora la costa</h4><a href="#receipts">Registro comunitario</a><a href="#network">Red de contactos</a><a href="#watches">Las redes de vigilancia</a><a href="#water">Nuestras aguas</a><a href="#journal">Diario y guías</a></div><div class="footer-column"><h4>Acerca de Costa Fuerte</h4><a href="#top">Volver arriba</a><a href="#start">Empieza aquí</a><a href="#faq">Preguntas y respuestas</a><a href="#sponsors">Nuestros patrocinadores</a></div></div></nav><p class="footer-support">Mantenimiento del sitio: <a href="https://228mooreelectric.com/">Moore Electric</a> · <a href="tel:+12282249150">(228) 224-9150</a><br>Moore Electric mantiene este sitio y cubre el registro de su dominio.</p>
+    <div class="hash">#COSTAFUERTE</div><nav id="footerMap" class="footer-map" aria-label="Explora Costa Fuerte"><h3>Explora Costa Fuerte</h3><div class="footer-columns"><div class="footer-column"><h4>Participa</h4><a href="#signup">Formas de ayudar</a><a href="#kids">Pequeños de la Costa</a><a href="#report">Denunciar vertidos</a><a href="#feedback">Ideas y comentarios</a></div><div class="footer-column"><h4>Explora la costa</h4><a href="#receipts">Registro comunitario</a><a href="#network">Red de contactos</a><a href="#watches">Las redes de vigilancia</a><a href="#water">Nuestras aguas</a><a href="#journal">Diario y guías</a></div><div class="footer-column"><h4>Acerca de Costa Fuerte</h4><a href="#top">Volver arriba</a><a href="#start">Empieza aquí</a><a href="#traction">Actividad en directo</a><a href="#faq">Preguntas y respuestas</a><a href="#sponsors">Nuestros patrocinadores</a></div></div></nav><p class="footer-support">Mantenimiento del sitio: <a href="https://228mooreelectric.com/">Moore Electric</a> · <a href="tel:+12282249150">(228) 224-9150</a><br>Moore Electric mantiene este sitio y cubre el registro de su dominio.</p>
     <p style="margin:0 0 14px"><a href="#signup" style="color:#ef8f4c;font-weight:700">Únete a Vigilancia del Bayou →</a>  ·  <a href="#report" style="color:#ef8f4c;font-weight:700">Denunciar vertidos de basura →</a>  ·  <a href="#receipts" style="color:#ef8f4c;font-weight:700">Registro comunitario →</a></p>
     <p style="margin:0 0 14px">Escribe al equipo: <a href="/cdn-cgi/l/email-protection#4371717b202c2230373037312c2d2403242e222a2f6d202c2e" style="color:#ef8f4c;font-weight:700"><span class="__cf_email__" data-cfemail="695b5b510a06081a1d1a1d1b06070e290e04080005470a0604">[email&#160;protected]</span></a></p>
     <p class="fine">Costa Fuerte — Centro de Vigilancia del Bayou es una página comunitaria para la costa del golfo de Mississippi. Los datos de contacto de los organismos y organizaciones se copiaron de páginas públicas oficiales consultadas el 15 de octubre de 2026. Esta página no presenta ni almacena denuncias, y no envía nada en tu nombre. Las consultas sobre participación y patrocinio se hacen mediante los enlaces de correo anteriores. Revisa y envía los mensajes desde tu propia aplicación de correo; esta página no tiene una base de datos de inscripciones. Para eventos organizados por programas oficiales, verifica los detalles en sus propias páginas oficiales.</p>
@@ -919,22 +914,20 @@ ESTADO:              Fotografiado, denunciado, retirado y registrado — entrada
   </div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 (function(){
 
   // Compact navigation; the links stay visible when JavaScript is disabled.
   var menu=document.getElementById('menuToggle');
   var links=document.getElementById('primaryLinks');
-  var navEl=document.querySelector('nav.top');
   document.documentElement.classList.add('menu-ready');menu.hidden=false;
-  function setMenu(open){menu.setAttribute('aria-expanded',String(open));links.classList.toggle('open',open);if(navEl)navEl.classList.toggle('nav-open',open);}
-  menu.addEventListener('click',function(){setMenu(menu.getAttribute('aria-expanded')!=='true');});
-  links.addEventListener('click',function(e){if(e.target.closest('a')){setMenu(false);}});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false);menu.focus();}});
+  menu.addEventListener('click',function(){var open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));links.classList.toggle('open',open);});
+  links.addEventListener('click',function(e){if(e.target.closest('a')){menu.setAttribute('aria-expanded','false');links.classList.remove('open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){menu.setAttribute('aria-expanded','false');links.classList.remove('open');menu.focus();}});
 
   // Filter the local directory without leaving the selected language.
   var orgFilters=document.querySelectorAll('.orgfilter');
-  function applyOrgFilters(){var active=Array.from(orgFilters).filter(function(input){return input.checked;}).map(function(input){return input.value;});document.querySelectorAll('#network details.org').forEach(function(card){card.hidden=active.length>0&&active.indexOf(card.dataset.cat)===-1;});}
+  function applyOrgFilters(){var active=Array.from(orgFilters).filter(function(input){return input.checked;}).map(function(input){return input.value;});document.querySelectorAll('details.org').forEach(function(card){card.hidden=active.length>0&&active.indexOf(card.dataset.cat)===-1;});}
   orgFilters.forEach(function(input){input.addEventListener('change',applyOrgFilters);});
 
   // Family learning activity. No storage, analytics, network calls or identifiers.
@@ -1031,6 +1024,7 @@ ESTADO:              Fotografiado, denunciado, retirado y registrado — entrada
   }
 })();
 </script>
+<script src="../activity.js" defer></script>
 <script src="../share.js" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"42e259363e0948a784881d13c9f0abe3","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
